@@ -1,0 +1,34 @@
+lean -j1 -o Distance.olean Distance.lean
+'Rhombus.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.steiner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.inner_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Cut.olean Cut.lean
+'Rhombus.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.log_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Collar.olean Collar.lean
+'Rhombus.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.normal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.trace_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.upper_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.collar_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.mixed_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.weak_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Oscillation.olean Oscillation.lean
+'Rhombus.exp_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.log_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+python -I check.py
+Area 442/125 work 10084/1365 pyramid quotient 1260500/20111
+Distance comparison margin at least 12/25 in the reduced polynomial
