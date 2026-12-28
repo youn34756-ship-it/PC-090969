@@ -1,0 +1,165 @@
+Rhombus.pc90969 : pressure < capValue
+Rhombus.pc90969_expanded :
+  sInf {r | ∃ u, TestVelocity u ∧ r = (5 * ∫ (x : Point) in omega, (hess u x).nuclear) / ∫ (x : Point), u x} <
+    sInf
+      (Set.range fun v =>
+        5 * ((List.map Hinge.cost v.folds).sum + (List.map Face.outerCost v.rim).sum) / ∫ (x : Point), v.u x)
+def Rhombus.pressure : ℝ :=
+sInf smoothRatios
+def Rhombus.smoothRatios : Set ℝ :=
+{r | ∃ u, TestVelocity u ∧ r = 5 * energy u / mass u}
+structure Rhombus.TestVelocity (u : Point → ℝ) : Prop
+number of parameters: 1
+parents:
+  Rhombus.TestVelocity.toSmoothField : SmoothField u
+fields:
+  Rhombus.SmoothField.diff : ContDiff ℝ (↑⊤) u
+  Rhombus.SmoothField.compact : HasCompactSupport u
+  Rhombus.TestVelocity.support : tsupport u ⊆ omega
+  Rhombus.TestVelocity.volume : 0 < mass u
+constructor:
+  Rhombus.TestVelocity.mk {u : Point → ℝ} (toSmoothField : SmoothField u) (support : tsupport u ⊆ omega)
+    (volume : 0 < mass u) : TestVelocity u
+field notation resolution order:
+  Rhombus.TestVelocity, Rhombus.SmoothField
+structure Rhombus.SmoothField (u : Point → ℝ) : Prop
+number of parameters: 1
+fields:
+  Rhombus.SmoothField.diff : ContDiff ℝ (↑⊤) u
+  Rhombus.SmoothField.compact : HasCompactSupport u
+constructor:
+  Rhombus.SmoothField.mk {u : Point → ℝ} (diff : ContDiff ℝ (↑⊤) u) (compact : HasCompactSupport u) : SmoothField u
+def Rhombus.omega : Set Point :=
+{p | |p.1| + 2 * |p.2| < 2}
+@[reducible] def Rhombus.Point : Type :=
+ℝ × ℝ
+def Rhombus.mass : (Point → ℝ) → ℝ :=
+fun u => ∫ (z : Point), u z
+def Rhombus.energy : (Point → ℝ) → ℝ :=
+fun u => ∫ (z : Point), (hess u z).nuclear
+def Rhombus.hess : (Point → ℝ) → Point → Form :=
+fun u z => { xx := dir (dir u ex) ex z, xy := dir (dir u ex) ey z, yy := dir (dir u ey) ey z }
+def Rhombus.dir : (Point → ℝ) → Point → Point → ℝ :=
+fun u v z => (fderiv ℝ u z) v
+def Rhombus.ex : Point :=
+(1, 0)
+def Rhombus.ey : Point :=
+(0, 1)
+def Rhombus.Form.nuclear : Form → ℝ :=
+fun A => |A.hi| + |A.lo|
+def Rhombus.Form.hi : Form → ℝ :=
+fun A => (A.tr + A.rad) / 2
+def Rhombus.Form.lo : Form → ℝ :=
+fun A => (A.tr - A.rad) / 2
+def Rhombus.Form.rad : Form → ℝ :=
+fun A => √((A.xx - A.yy) ^ 2 + 4 * A.xy ^ 2)
+def Rhombus.Form.tr : Form → ℝ :=
+fun A => A.xx + A.yy
+Rhombus.Form.roots (A : Form) (t : ℝ) : (A.xx - t) * (A.yy - t) - A.xy ^ 2 = (t - A.hi) * (t - A.lo)
+def Rhombus.capValue : ℝ :=
+sInf (Set.range Cap.quotient)
+structure Rhombus.Cap : Type
+number of parameters: 0
+fields:
+  Rhombus.Cap.rim : List Face
+  Rhombus.Cap.cells : List Panel
+  Rhombus.Cap.folds : List Hinge
+  Rhombus.Cap.u : Point → ℝ
+  Rhombus.Cap.polygon : Polygon self.rim
+  Rhombus.Cap.inside : insideFaces self.rim ⊆ plate
+  Rhombus.Cap.valid : ∀ p ∈ self.cells, p.Valid self.u (insideFaces self.rim)
+  Rhombus.Cap.cover : ∀ z ∈ insideFaces self.rim, ∃ p ∈ self.cells, z ∈ p.region
+  Rhombus.Cap.disjoint : List.Pairwise (fun p q => Disjoint (interior p.region) (interior q.region)) self.cells
+  Rhombus.Cap.incidence : (List.flatMap Panel.walls self.cells).Perm (List.flatMap Hinge.sides self.folds ++ self.rim)
+  Rhombus.Cap.cont : Continuous self.u
+  Rhombus.Cap.concave : ConcaveOn ℝ (insideFaces self.rim) self.u
+  Rhombus.Cap.zero : ∀ z ∈ frontier (insideFaces self.rim), self.u z = 0
+  Rhombus.Cap.outside : ∀ z ∉ insideFaces self.rim, self.u z = 0
+  Rhombus.Cap.nonzero : ∃ z, self.u z ≠ 0
+constructor:
+  Rhombus.Cap.mk (rim : List Face) (cells : List Panel) (folds : List Hinge) (u : Point → ℝ) (polygon : Polygon rim)
+    (inside : insideFaces rim ⊆ plate) (valid : ∀ p ∈ cells, p.Valid u (insideFaces rim))
+    (cover : ∀ z ∈ insideFaces rim, ∃ p ∈ cells, z ∈ p.region)
+    (disjoint : List.Pairwise (fun p q => Disjoint (interior p.region) (interior q.region)) cells)
+    (incidence : (List.flatMap Panel.walls cells).Perm (List.flatMap Hinge.sides folds ++ rim)) (cont : Continuous u)
+    (concave : ConcaveOn ℝ (insideFaces rim) u) (zero : ∀ z ∈ frontier (insideFaces rim), u z = 0)
+    (outside : ∀ z ∉ insideFaces rim, u z = 0) (nonzero : ∃ z, u z ≠ 0) : Cap
+structure Rhombus.Polygon (fs : List Face) : Prop
+number of parameters: 1
+fields:
+  Rhombus.Polygon.loop : ∃ p, Walk p fs p
+  Rhombus.Polygon.vertices : ∀ e ∈ fs, e.a ≠ e.b ∧ e.a ∈ insideFaces fs ∧ e.b ∈ insideFaces fs
+  Rhombus.Polygon.full : (interior (insideFaces fs)).Nonempty
+constructor:
+  Rhombus.Polygon.mk {fs : List Face} (loop : ∃ p, Walk p fs p)
+    (vertices : ∀ e ∈ fs, e.a ≠ e.b ∧ e.a ∈ insideFaces fs ∧ e.b ∈ insideFaces fs)
+    (full : (interior (insideFaces fs)).Nonempty) : Polygon fs
+inductive Rhombus.Walk : Point → List Face → Point → Prop
+number of parameters: 0
+constructors:
+Rhombus.Walk.nil : ∀ (a : Point), Walk a [] a
+Rhombus.Walk.cons : ∀ {q : Point} {fs : List Face} (e : Face), Walk e.b fs q → Walk e.a (e :: fs) q
+structure Rhombus.Panel.Valid (p : Panel) (u : Point → ℝ) (P : Set Point) : Prop
+number of parameters: 3
+fields:
+  Rhombus.Panel.Valid.polygon : Polygon p.walls
+  Rhombus.Panel.Valid.within : p.region ⊆ P
+  Rhombus.Panel.Valid.same : ∀ e ∈ p.walls, e.f = p.plane
+  Rhombus.Panel.Valid.eq : Set.EqOn u p.plane.val p.region
+constructor:
+  Rhombus.Panel.Valid.mk {p : Panel} {u : Point → ℝ} {P : Set Point} (polygon : Polygon p.walls) (within : p.region ⊆ P)
+    (same : ∀ e ∈ p.walls, e.f = p.plane) (eq : Set.EqOn u p.plane.val p.region) : p.Valid u P
+def Rhombus.Panel.region : Panel → Set Point :=
+fun p => insideFaces p.walls
+def Rhombus.insideFaces : List Face → Set Point :=
+fun fs => {z | ∀ e ∈ fs, side e.a e.b z ≤ 0}
+def Rhombus.side : Point → Point → Point → ℝ :=
+fun a b z => pairing (b.2 - a.2) (a.1 - b.1) a z
+def Rhombus.Plane.val : Plane → Point → ℝ :=
+fun f z => proj f.grad.1 f.grad.2 z + f.bias
+structure Rhombus.Face : Type
+number of parameters: 0
+fields:
+  Rhombus.Face.a : Point
+  Rhombus.Face.b : Point
+  Rhombus.Face.f : Plane
+constructor:
+  Rhombus.Face.mk (a b : Point) (f : Plane) : Face
+structure Rhombus.Hinge : Type
+number of parameters: 0
+fields:
+  Rhombus.Hinge.left : Face
+  Rhombus.Hinge.right : Plane
+constructor:
+  Rhombus.Hinge.mk (left : Face) (right : Plane) : Hinge
+def Rhombus.Hinge.sides : Hinge → List Face :=
+fun h => [h.left, h.other]
+def Rhombus.Hinge.other : Hinge → Face :=
+fun h => { a := h.left.b, b := h.left.a, f := h.right }
+def Rhombus.Cap.quotient : Cap → ℝ :=
+fun v => 5 * v.variation / mass v.u
+def Rhombus.Cap.variation : Cap → ℝ :=
+fun v => (List.map Hinge.cost v.folds).sum + (List.map Face.outerCost v.rim).sum
+def Rhombus.Hinge.cost : Hinge → ℝ :=
+fun h => h.left.jump h.right.grad
+def Rhombus.Face.outerCost : Face → ℝ :=
+fun e => e.jump 0
+def Rhombus.Face.jump : Face → Point → ℝ :=
+fun e g => e.len * |proj e.out.1 e.out.2 (e.f.grad - g)|
+def Rhombus.Face.out : Face → Point :=
+fun e => ((e.b.2 - e.a.2) / e.len, (e.a.1 - e.b.1) / e.len)
+def Rhombus.Face.len : Face → ℝ :=
+fun e => √((e.b.1 - e.a.1) ^ 2 + (e.b.2 - e.a.2) ^ 2)
+def Rhombus.proj : ℝ → ℝ → Point → ℝ :=
+fun a b z => a * z.1 + b * z.2
+def Rhombus.plate : Set Point :=
+{p | |p.1| + 2 * |p.2| ≤ 2}
+Rhombus.strictPressure : pressure * optimum < 10
+Rhombus.extremalExists : ∃ R φ c, RimConvergence R φ c
+Rhombus.RimConvergence.forcedCubic {R : ℕ → TraceData} {φ : ℕ → ℕ} {c : Curve} (l : RimConvergence R φ c)
+  (eq : pressure * optimum = 10) : cubicLoss c
+Rhombus.RimConvergence.notCubicLoss {R : ℕ → TraceData} {φ : ℕ → ℕ} {c : Curve} (l : RimConvergence R φ c) :
+  ¬cubicLoss c
+'Rhombus.strictPressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pc90969' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pc90969_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]

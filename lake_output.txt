@@ -1,0 +1,1127 @@
+✔ [2905/3117] Built ArcImports (1.0s)
+⚠ [2906/3117] Built Distance (1.9s)
+warning: submission/Distance.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Distance.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Distance.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Distance.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Distance.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Distance.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Distance.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Distance.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Distance.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Distance.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: submission/Distance.lean:70:0: 'Rhombus.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Distance.lean:71:0: 'Rhombus.turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Distance.lean:72:0: 'Rhombus.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Distance.lean:73:0: 'Rhombus.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Distance.lean:74:0: 'Rhombus.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Distance.lean:75:0: 'Rhombus.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Distance.lean:76:0: 'Rhombus.steiner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Distance.lean:77:0: 'Rhombus.inner_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Distance.lean:78:0: 'Rhombus.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2907/3117] Built Oscillation (2.4s)
+warning: submission/Oscillation.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/Oscillation.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: submission/Oscillation.lean:59:0: 'Rhombus.exp_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Oscillation.lean:60:0: 'Rhombus.logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Oscillation.lean:61:0: 'Rhombus.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Oscillation.lean:62:0: 'Rhombus.log_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2908/3117] Built ArcDeviation (1.8s)
+info: submission/ArcDeviation.lean:52:0: 'Rhombus.arcSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcDeviation.lean:53:0: 'Rhombus.arcConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcDeviation.lean:54:0: 'Rhombus.arcIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcDeviation.lean:55:0: 'Rhombus.arcDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2909/3117] Built RimGrid (1.5s)
+info: submission/RimGrid.lean:55:0: 'Rhombus.stepPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimGrid.lean:56:0: 'Rhombus.stepSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimGrid.lean:57:0: 'Rhombus.tileEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimGrid.lean:58:0: 'Rhombus.tileSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimGrid.lean:59:0: 'Rhombus.tileSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimGrid.lean:60:0: 'Rhombus.ArcControl.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2910/3117] Built GridCauchy (1.6s)
+info: submission/GridCauchy.lean:56:0: 'Rhombus.gridUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GridCauchy.lean:57:0: 'Rhombus.ArcControl.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2911/3117] Built RimCompact (1.6s)
+info: submission/RimCompact.lean:44:0: 'Rhombus.ArcControl.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2912/3117] Built ArcTransfer (1.5s)
+info: submission/ArcTransfer.lean:51:0: 'Rhombus.constArcInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcTransfer.lean:52:0: 'Rhombus.meanDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcTransfer.lean:53:0: 'Rhombus.arcCompare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcTransfer.lean:54:0: 'Rhombus.ArcControl.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2913/3117] Built HalfMeans (1.8s)
+info: submission/HalfMeans.lean:59:0: 'Rhombus.ArcRegular.slopeEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HalfMeans.lean:60:0: 'Rhombus.ArcRegular.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HalfMeans.lean:61:0: 'Rhombus.ArcRegular.mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2914/3117] Built ArcDerivative (2.1s)
+info: submission/ArcDerivative.lean:48:0: 'Rhombus.ArcRegular.atPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2915/3117] Built LipschitzRim (1.4s)
+info: submission/LipschitzRim.lean:52:0: 'Rhombus.ArcRegular.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LipschitzRim.lean:53:0: 'Rhombus.RimLimit.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LipschitzRim.lean:54:0: 'Rhombus.ArcControl.lipschitzLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2916/3117] Built RimVariance (1.6s)
+info: submission/RimVariance.lean:46:0: 'Rhombus.arcErrorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimVariance.lean:47:0: 'Rhombus.arcGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2917/3117] Built ShortArcs (1.8s)
+info: submission/ShortArcs.lean:46:0: 'Rhombus.SmallOscillation.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2918/3117] Built RimPeriod (1.5s)
+info: submission/RimPeriod.lean:38:0: 'Rhombus.RimLimit.repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimPeriod.lean:39:0: 'Rhombus.SmallOscillation.periodicLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2919/3117] Built RimSelection (1.4s)
+info: submission/RimSelection.lean:37:0: 'Rhombus.SmallOscillation.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimSelection.lean:38:0: 'Rhombus.RimLimit.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimSelection.lean:39:0: 'Rhombus.RimLimit.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimSelection.lean:40:0: 'Rhombus.RimField.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimSelection.lean:41:0: 'Rhombus.SmallOscillation.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2920/3117] Built RimFields (1.5s)
+info: submission/RimFields.lean:48:0: 'Rhombus.unitNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimFields.lean:49:0: 'Rhombus.rimCompactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2921/3117] Built RimFTC (1.3s)
+warning: submission/RimFTC.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/RimFTC.lean: imports `Mathlib.Analysis.Calculus.Deriv.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [2922/3117] Built RimPath (1.4s)
+info: submission/RimPath.lean:41:0: 'Rhombus.RimField.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimPath.lean:42:0: 'Rhombus.RimField.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimPath.lean:43:0: 'Rhombus.pathRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2923/3117] Built CenteredArc (1.6s)
+info: submission/CenteredArc.lean:59:0: 'Rhombus.centerVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CenteredArc.lean:60:0: 'Rhombus.logarithmArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2924/3117] Built NormalArc (1.6s)
+info: submission/NormalArc.lean:36:0: 'Rhombus.unitVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2925/3117] Built PlateImports (1.4s)
+warning: submission/PlateImports.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/PlateImports.lean: imports `Mathlib.MeasureTheory.Group.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/PlateImports.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [2926/3117] Built PlateStrips (1.6s)
+info: submission/PlateStrips.lean:49:0: 'Rhombus.plateBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PlateStrips.lean:50:0: 'Rhombus.boxCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PlateStrips.lean:51:0: 'Rhombus.plateFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PlateStrips.lean:52:0: 'Rhombus.stripBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PlateStrips.lean:53:0: 'Rhombus.shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2927/3117] Built SlabArea (1.6s)
+info: submission/SlabArea.lean:40:0: 'Rhombus.shearSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SlabArea.lean:41:0: 'Rhombus.slabArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SlabArea.lean:42:0: 'Rhombus.pairCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SlabArea.lean:43:0: 'Rhombus.pairInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2928/3117] Built PlateMoment (1.7s)
+info: submission/PlateMoment.lean:40:0: 'Rhombus.plateMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2929/3117] Built PlatePlanes (1.6s)
+info: submission/PlatePlanes.lean:40:0: 'Rhombus.pairAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PlatePlanes.lean:41:0: 'Rhombus.cuttingPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2930/3117] Built CenteredNormal (1.6s)
+info: submission/CenteredNormal.lean:60:0: 'Rhombus.Centered.sizeInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CenteredNormal.lean:61:0: 'Rhombus.Centered.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CenteredNormal.lean:62:0: 'Rhombus.Centered.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CenteredNormal.lean:63:0: 'Rhombus.Centered.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2931/3117] Built ArcFrame (1.5s)
+info: submission/ArcFrame.lean:54:0: 'Rhombus.positiveMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcFrame.lean:55:0: 'Rhombus.ArcFrame.bp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcFrame.lean:56:0: 'Rhombus.ArcFrame.ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcFrame.lean:57:0: 'Rhombus.ArcFrame.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2932/3117] Built ArcBounds (1.6s)
+info: submission/ArcBounds.lean:53:0: 'Rhombus.ArcFrame.amgm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcBounds.lean:54:0: 'Rhombus.ArcFrame.unitMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcBounds.lean:55:0: 'Rhombus.ArcFrame.sizePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcBounds.lean:56:0: 'Rhombus.ArcFrame.defectPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcBounds.lean:57:0: 'Rhombus.youngAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2933/3117] Built DefectControl (1.7s)
+info: submission/DefectControl.lean:48:0: 'Rhombus.ArcFrame.young' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DefectControl.lean:49:0: 'Rhombus.ArcFrame.absorbSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2934/3117] Built ArcTrace (2.2s)
+info: submission/ArcTrace.lean:52:0: 'Rhombus.sweepEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcTrace.lean:53:0: 'Rhombus.ArcFrame.offsetFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcTrace.lean:54:0: 'Rhombus.crossControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2935/3117] Built ArcCross (1.0s)
+info: submission/ArcCross.lean:44:0: 'Rhombus.ArcFrame.relMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcCross.lean:45:0: 'Rhombus.residualEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcCross.lean:46:0: 'Rhombus.ArcFrame.crossBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2936/3117] Built SweptBound (1.5s)
+info: submission/SweptBound.lean:53:0: 'Rhombus.ArcFrame.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SweptBound.lean:54:0: 'Rhombus.ArcFrame.offsetMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2937/3117] Built OffsetIntegrable (1.6s)
+info: submission/OffsetIntegrable.lean:37:0: 'Rhombus.sweepCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/OffsetIntegrable.lean:38:0: 'Rhombus.ArcFrame.offsetInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2938/3117] Built CutSupport (1.5s)
+info: submission/CutSupport.lean:56:0: 'Rhombus.planeIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CutSupport.lean:57:0: 'Rhombus.SupportedArc.slacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CutSupport.lean:58:0: 'Rhombus.SupportedArc.lossPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2939/3117] Built CutArea (1.5s)
+info: submission/CutArea.lean:56:0: 'Rhombus.inAffected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CutArea.lean:57:0: 'Rhombus.affectedPlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CutArea.lean:58:0: 'Rhombus.affectedMeas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CutArea.lean:59:0: 'Rhombus.chordCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CutArea.lean:60:0: 'Rhombus.SupportedArc.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2940/3117] Built CutVolume (1.6s)
+info: submission/CutVolume.lean:63:0: 'Rhombus.PlateFunction.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CutVolume.lean:64:0: 'Rhombus.PlateFunction.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CutVolume.lean:65:0: 'Rhombus.PlateFunction.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CutVolume.lean:66:0: 'Rhombus.SupportedArc.volumeLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2941/3117] Built Chains (1.6s)
+info: submission/Chains.lean:57:0: 'Rhombus.Chain.less' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Chains.lean:58:0: 'Rhombus.Chain.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Chains.lean:59:0: 'Rhombus.length₁_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Chains.lean:60:0: 'Rhombus.length₁_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Chains.lean:61:0: 'Rhombus.turnBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2942/3117] Built ChainBounds (1.6s)
+info: submission/ChainBounds.lean:50:0: 'Rhombus.joinEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainBounds.lean:51:0: 'Rhombus.Chain.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainBounds.lean:52:0: 'Rhombus.Chain.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainBounds.lean:53:0: 'Rhombus.Chain.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2943/3117] Built ChainOptimum (1.5s)
+info: submission/ChainOptimum.lean:54:0: 'Rhombus.boxArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainOptimum.lean:55:0: 'Rhombus.PlateFunction.massEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainOptimum.lean:56:0: 'Rhombus.Chain.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainOptimum.lean:57:0: 'Rhombus.ratioBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainOptimum.lean:58:0: 'Rhombus.optimum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainOptimum.lean:59:0: 'Rhombus.Chain.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2944/3117] Built TestCap (2.1s)
+info: submission/TestCap.lean:59:0: 'Rhombus.squarePlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TestCap.lean:60:0: 'Rhombus.testAdmissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TestCap.lean:61:0: 'Rhombus.squareEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TestCap.lean:62:0: 'Rhombus.squareChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TestCap.lean:63:0: 'Rhombus.optimum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2945/3117] Built ChordWork (1.6s)
+info: submission/ChordWork.lean:66:0: 'Rhombus.endFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChordWork.lean:67:0: 'Rhombus.SupportedArc.chordEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChordWork.lean:68:0: 'Rhombus.SupportedArc.chordWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChordWork.lean:69:0: 'Rhombus.SupportedArc.cutWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2946/3117] Built ChordDefect (1.7s)
+info: submission/ChordDefect.lean:60:0: 'Rhombus.SupportedArc.cutBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChordDefect.lean:61:0: 'Rhombus.absorbProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChordDefect.lean:62:0: 'Rhombus.SupportedArc.oscillation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2947/3117] Built RimRun (1.5s)
+info: submission/RimRun.lean:73:0: 'Rhombus.Run.lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimRun.lean:74:0: 'Rhombus.FixedOn.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimRun.lean:75:0: 'Rhombus.FixedOn.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimRun.lean:76:0: 'Rhombus.Run.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimRun.lean:77:0: 'Rhombus.Run.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimRun.lean:78:0: 'Rhombus.Run.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2948/3117] Built RimPeriodic (1.3s)
+warning: submission/RimPeriodic.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [2949/3117] Built PolygonRim (1.4s)
+info: submission/PolygonRim.lean:56:0: 'Rhombus.Run.gInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonRim.lean:57:0: 'Rhombus.PolygonRim.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonRim.lean:58:0: 'Rhombus.PolygonRim.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2950/3117] Built PolygonChain (1.6s)
+info: submission/PolygonChain.lean:61:0: 'Rhombus.PolygonRim.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonChain.lean:62:0: 'Rhombus.PolygonRim.toChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonChain.lean:63:0: 'Rhombus.PolygonRim.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2951/3117] Built PolygonCut (1.8s)
+info: submission/PolygonCut.lean:41:0: 'Rhombus.PolygonRim.subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonCut.lean:42:0: 'Rhombus.PolygonRim.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonCut.lean:43:0: 'Rhombus.PolygonRim.retains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonCut.lean:44:0: 'Rhombus.PolygonRim.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2952/3117] Built ChainProjection (1.5s)
+info: submission/ChainProjection.lean:54:0: 'Rhombus.fractionTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainProjection.lean:55:0: 'Rhombus.Chain.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainProjection.lean:56:0: 'Rhombus.forcedInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainProjection.lean:57:0: 'Rhombus.Chain.confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2953/3117] Built RimDiameter (1.7s)
+info: submission/RimDiameter.lean:48:0: 'Rhombus.PolygonRim.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimDiameter.lean:49:0: 'Rhombus.lengthIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimDiameter.lean:50:0: 'Rhombus.PolygonRim.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimDiameter.lean:51:0: 'Rhombus.PolygonRim.localBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2954/3117] Built RimScale (1.5s)
+info: submission/RimScale.lean:54:0: 'Rhombus.PolygonRim.smallMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimScale.lean:55:0: 'Rhombus.PolygonRim.maxHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimScale.lean:56:0: 'Rhombus.PolygonRim.slopeFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2955/3117] Built NearOptimal (1.6s)
+info: submission/NearOptimal.lean:60:0: 'Rhombus.slopeMin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NearOptimal.lean:61:0: 'Rhombus.invBound_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NearOptimal.lean:62:0: 'Rhombus.speedTop_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NearOptimal.lean:63:0: 'Rhombus.speedBase_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NearOptimal.lean:64:0: 'Rhombus.PolygonRim.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NearOptimal.lean:65:0: 'Rhombus.NearOptimal.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NearOptimal.lean:66:0: 'Rhombus.NearOptimal.speedMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NearOptimal.lean:67:0: 'Rhombus.NearOptimal.speedMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NearOptimal.lean:68:0: 'Rhombus.NearOptimal.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NearOptimal.lean:69:0: 'Rhombus.NearOptimal.inverseMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2956/3117] Built PolygonUniform (1.6s)
+info: submission/PolygonUniform.lean:61:0: 'Rhombus.uniformC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonUniform.lean:62:0: 'Rhombus.logMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonUniform.lean:63:0: 'Rhombus.NearOptimal.logEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonUniform.lean:64:0: 'Rhombus.NearOptimal.logBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonUniform.lean:65:0: 'Rhombus.NearOptimal.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonUniform.lean:66:0: 'Rhombus.normalTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2957/3117] Built PolygonVariance (1.6s)
+info: submission/PolygonVariance.lean:61:0: 'Rhombus.NearOptimal.allThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PolygonVariance.lean:62:0: 'Rhombus.Efficient.hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2958/3117] Built RimConvergence (1.4s)
+info: submission/RimConvergence.lean:64:0: 'Rhombus.Efficient.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimConvergence.lean:65:0: 'Rhombus.RimConvergence.speedGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimConvergence.lean:66:0: 'Rhombus.RimConvergence.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimConvergence.lean:67:0: 'Rhombus.RimConvergence.fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2959/3117] Built RimPosition (1.6s)
+info: submission/RimPosition.lean:56:0: 'Rhombus.PolygonRim.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimPosition.lean:57:0: 'Rhombus.RimConvergence.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimPosition.lean:58:0: 'Rhombus.RimConvergence.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimPosition.lean:59:0: 'Rhombus.RimConvergence.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimPosition.lean:60:0: 'Rhombus.RimConvergence.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimPosition.lean:61:0: 'Rhombus.RimConvergence.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimPosition.lean:62:0: 'Rhombus.RimConvergence.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2960/3117] Built LimitSupport (1.4s)
+info: submission/LimitSupport.lean:61:0: 'Rhombus.fullIcc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LimitSupport.lean:62:0: 'Rhombus.RimConvergence.normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LimitSupport.lean:63:0: 'Rhombus.RimConvergence.gCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LimitSupport.lean:64:0: 'Rhombus.RimConvergence.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LimitSupport.lean:65:0: 'Rhombus.RingEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LimitSupport.lean:66:0: 'Rhombus.oneTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LimitSupport.lean:67:0: 'Rhombus.interiorMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2961/3117] Built Enclosure (1.5s)
+info: submission/Enclosure.lean:61:0: 'Rhombus.RimConvergence.halfPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Enclosure.lean:62:0: 'Rhombus.RimConvergence.enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2962/3117] Built Envelope (1.4s)
+info: submission/Envelope.lean:56:0: 'Rhombus.toEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Envelope.lean:57:0: 'Rhombus.fromEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Envelope.lean:58:0: 'Rhombus.envPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Envelope.lean:59:0: 'Rhombus.envStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Envelope.lean:60:0: 'Rhombus.envSupports' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Envelope.lean:61:0: 'Rhombus.RimConvergence.faceCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Envelope.lean:62:0: 'Rhombus.RimConvergence.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Envelope.lean:63:0: 'Rhombus.envZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2963/3117] Built EnvelopeContinuity (1.6s)
+info: submission/EnvelopeContinuity.lean:54:0: 'Rhombus.unitAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EnvelopeContinuity.lean:55:0: 'Rhombus.pairDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EnvelopeContinuity.lean:56:0: 'Rhombus.RimConvergence.envLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EnvelopeContinuity.lean:57:0: 'Rhombus.RimConvergence.plateEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2964/3117] Built EnvelopeLimit (1.4s)
+info: submission/EnvelopeLimit.lean:44:0: 'Rhombus.RimConvergence.pointBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EnvelopeLimit.lean:45:0: 'Rhombus.RimConvergence.excessLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EnvelopeLimit.lean:46:0: 'Rhombus.RimConvergence.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2965/3117] Built EnvelopeMass (1.5s)
+info: submission/EnvelopeMass.lean:65:0: 'Rhombus.RimConvergence.massLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/EnvelopeMass.lean:66:0: 'Rhombus.RimConvergence.workUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2966/3117] Built LimitArc (1.5s)
+info: submission/LimitArc.lean:43:0: 'Rhombus.primitive_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LimitArc.lean:44:0: 'Rhombus.RimConvergence.traced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LimitArc.lean:45:0: 'Rhombus.RimConvergence.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2967/3117] Built ApproxPlane (1.6s)
+info: submission/ApproxPlane.lean:53:0: 'Rhombus.ArcFrame.uniformSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ApproxPlane.lean:54:0: 'Rhombus.SupportedArc.planeError' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ApproxPlane.lean:55:0: 'Rhombus.SupportedArc.chordPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ApproxPlane.lean:56:0: 'Rhombus.SupportedArc.inscribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2968/3117] Built CurveMesh (1.6s)
+info: submission/CurveMesh.lean:43:0: 'Rhombus.node_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CurveMesh.lean:44:0: 'Rhombus.node_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CurveMesh.lean:45:0: 'Rhombus.node_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CurveMesh.lean:46:0: 'Rhombus.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CurveMesh.lean:47:0: 'Rhombus.RimConvergence.meshOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CurveMesh.lean:48:0: 'Rhombus.RimConvergence.meshInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2969/3117] Built MeshChain (1.6s)
+info: submission/MeshChain.lean:58:0: 'Rhombus.RimConvergence.meshEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MeshChain.lean:59:0: 'Rhombus.RimConvergence.meshChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2970/3117] Built MeshMass (1.5s)
+info: submission/MeshMass.lean:37:0: 'Rhombus.PlateFunction.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MeshMass.lean:38:0: 'Rhombus.PlateFunction.lowerMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MeshMass.lean:39:0: 'Rhombus.meshExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2971/3117] Built ExactEnvelope (1.6s)
+info: submission/ExactEnvelope.lean:49:0: 'Rhombus.RimConvergence.envComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ExactEnvelope.lean:50:0: 'Rhombus.Curve.gpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ExactEnvelope.lean:51:0: 'Rhombus.RimConvergence.envelopeExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ExactEnvelope.lean:52:0: 'Rhombus.RimConvergence.interiorPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2972/3117] Built SlopeRigidity (1.5s)
+info: submission/SlopeRigidity.lean:45:0: 'Rhombus.RimConvergence.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SlopeRigidity.lean:46:0: 'Rhombus.RimConvergence.periodG' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SlopeRigidity.lean:47:0: 'Rhombus.RimConvergence.periodPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2973/3117] Built FlatInterval (1.5s)
+info: submission/FlatInterval.lean:55:0: 'Rhombus.RimConvergence.flatBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2974/3117] Built SupportDirection (1.9s)
+info: submission/SupportDirection.lean:58:0: 'Rhombus.RimConvergence.pairDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SupportDirection.lean:59:0: 'Rhombus.RimConvergence.perpendicular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SupportDirection.lean:60:0: 'Rhombus.unitDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2975/3117] Built ContactLine (1.4s)
+info: submission/ContactLine.lean:60:0: 'Rhombus.RimConvergence.sameNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ContactLine.lean:61:0: 'Rhombus.RimConvergence.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ContactLine.lean:62:0: 'Rhombus.commonLine.refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ContactLine.lean:63:0: 'Rhombus.commonLine.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ContactLine.lean:64:0: 'Rhombus.commonLine.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ContactLine.lean:65:0: 'Rhombus.commonLine.contactAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ContactLine.lean:66:0: 'Rhombus.RimConvergence.flatEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ContactLine.lean:67:0: 'Rhombus.sideGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2976/3117] Built ArcOrder (1.6s)
+info: submission/ArcOrder.lean:65:0: 'Rhombus.sideFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcOrder.lean:66:0: 'Rhombus.RimConvergence.gapForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcOrder.lean:67:0: 'Rhombus.RimConvergence.zeroGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcOrder.lean:68:0: 'Rhombus.RimConvergence.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcOrder.lean:69:0: 'Rhombus.RimConvergence.outsideOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcOrder.lean:70:0: 'Rhombus.RimConvergence.duplicateLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2977/3117] Built ContactSlope (1.6s)
+info: submission/ContactSlope.lean:63:0: 'Rhombus.RimConvergence.orderedSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ContactSlope.lean:64:0: 'Rhombus.RimConvergence.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ContactSlope.lean:65:0: 'Rhombus.RimConvergence.contactSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2978/3117] Built ActivePlane (1.6s)
+info: submission/ActivePlane.lean:51:0: 'Rhombus.RimConvergence.gradCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ActivePlane.lean:52:0: 'Rhombus.RimConvergence.supportCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ActivePlane.lean:53:0: 'Rhombus.supportGrad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ActivePlane.lean:54:0: 'Rhombus.RimConvergence.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ActivePlane.lean:55:0: 'Rhombus.RimConvergence.activeGrad' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2979/3117] Built BoundaryTrace (1.5s)
+info: submission/BoundaryTrace.lean:64:0: 'Rhombus.compactThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryTrace.lean:65:0: 'Rhombus.RimConvergence.gradAgreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryTrace.lean:66:0: 'Rhombus.RimConvergence.uniformActive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryTrace.lean:67:0: 'Rhombus.RimConvergence.boundaryTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2980/3117] Built RadialDerivative (1.8s)
+warning: submission/RadialDerivative.lean: imports `Mathlib.Analysis.SpecialFunctions.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: submission/RadialDerivative.lean:54:0: 'Rhombus.radialDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RadialDerivative.lean:55:0: 'Rhombus.radialConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2981/3117] Built RimCoverage (1.9s)
+info: submission/RimCoverage.lean:60:0: 'Rhombus.RimConvergence.nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimCoverage.lean:61:0: 'Rhombus.RimConvergence.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2982/3117] Built SimpleRim (1.6s)
+info: submission/SimpleRim.lean:56:0: 'Rhombus.RimConvergence.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SimpleRim.lean:57:0: 'Rhombus.RimConvergence.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SimpleRim.lean:58:0: 'Rhombus.RimConvergence.oneCircuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2983/3117] Built ConvexBody (1.7s)
+info: submission/ConvexBody.lean:76:0: 'Rhombus.bodyClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ConvexBody.lean:77:0: 'Rhombus.pairAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ConvexBody.lean:78:0: 'Rhombus.bodyConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ConvexBody.lean:79:0: 'Rhombus.bodyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ConvexBody.lean:80:0: 'Rhombus.capConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ConvexBody.lean:81:0: 'Rhombus.RimConvergence.positiveIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ConvexBody.lean:82:0: 'Rhombus.RimConvergence.zeroRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ConvexBody.lean:83:0: 'Rhombus.RimConvergence.inPlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ConvexBody.lean:84:0: 'Rhombus.RimConvergence.compactBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2984/3117] Built BoundaryBody (1.5s)
+info: submission/BoundaryBody.lean:55:0: 'Rhombus.RimConvergence.gradNe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryBody.lean:56:0: 'Rhombus.RimConvergence.interiorEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryBody.lean:57:0: 'Rhombus.RimConvergence.rimEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryBody.lean:58:0: 'Rhombus.RimConvergence.bijectiveRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2985/3117] Built ShortLift (1.9s)
+info: submission/ShortLift.lean:55:0: 'Rhombus.sameNode.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShortLift.lean:56:0: 'Rhombus.RimConvergence.shiftNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShortLift.lean:57:0: 'Rhombus.RimConvergence.shortLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShortLift.lean:58:0: 'Rhombus.RimConvergence.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2986/3117] Built InverseArc (1.9s)
+info: submission/InverseArc.lean:64:0: 'Rhombus.RimConvergence.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/InverseArc.lean:65:0: 'Rhombus.RimConvergence.shortInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2987/3117] Built BoundaryLip (1.5s)
+info: submission/BoundaryLip.lean:48:0: 'Rhombus.RimConvergence.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryLip.lean:49:0: 'Rhombus.RimConvergence.fieldLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryLip.lean:50:0: 'Rhombus.RimConvergence.normalLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2988/3117] Built TangentControl (1.6s)
+info: submission/TangentControl.lean:63:0: 'Rhombus.RimConvergence.slopeLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TangentControl.lean:64:0: 'Rhombus.squareLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TangentControl.lean:65:0: 'Rhombus.pairSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TangentControl.lean:66:0: 'Rhombus.RimConvergence.tangentError' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2989/3117] Built NormalCollar (1.8s)
+info: submission/NormalCollar.lean:61:0: 'Rhombus.inwardPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalCollar.lean:62:0: 'Rhombus.RimConvergence.dotBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalCollar.lean:63:0: 'Rhombus.RimConvergence.interiorRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2990/3117] Built InnerDistance (1.5s)
+info: submission/InnerDistance.lean:66:0: 'Rhombus.RimConvergence.depthMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/InnerDistance.lean:67:0: 'Rhombus.RimConvergence.depthPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/InnerDistance.lean:68:0: 'Rhombus.RimConvergence.depthNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/InnerDistance.lean:69:0: 'Rhombus.RimConvergence.depthLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/InnerDistance.lean:70:0: 'Rhombus.RimConvergence.distanceCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2991/3117] Built NormalFoot (1.5s)
+info: submission/NormalFoot.lean:62:0: 'Rhombus.outwardPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalFoot.lean:63:0: 'Rhombus.RimConvergence.foot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalFoot.lean:64:0: 'Rhombus.RimConvergence.normalForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalFoot.lean:65:0: 'Rhombus.RimConvergence.normalLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalFoot.lean:66:0: 'Rhombus.RimConvergence.minDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2992/3117] Built CollarMap (1.7s)
+info: submission/CollarMap.lean:71:0: 'Rhombus.RimConvergence.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CollarMap.lean:72:0: 'Rhombus.RimConvergence.collarChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2993/3117] Built ExceptionalLevels (1.4s)
+info: submission/ExceptionalLevels.lean:39:0: 'Rhombus.plateauLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ExceptionalLevels.lean:40:0: 'Rhombus.finiteImageConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2994/3117] Built PlateContact (1.6s)
+info: submission/PlateContact.lean:53:0: 'Rhombus.RimConvergence.edgeFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PlateContact.lean:54:0: 'Rhombus.RimConvergence.wallsFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2995/3117] Built DistanceReduction (1.5s)
+info: submission/DistanceReduction.lean:48:0: 'Rhombus.RimConvergence.constantSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DistanceReduction.lean:49:0: 'Rhombus.RimConvergence.constantWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DistanceReduction.lean:50:0: 'Rhombus.RimConvergence.distanceVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2996/3117] Built ArcLength (1.5s)
+info: submission/ArcLength.lean:56:0: 'Rhombus.axisSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcLength.lean:57:0: 'Rhombus.RimConvergence.arcLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcLength.lean:58:0: 'Rhombus.squareSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcLength.lean:59:0: 'Rhombus.RimConvergence.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2997/3117] Built DepthDeficit (1.7s)
+info: submission/DepthDeficit.lean:54:0: 'Rhombus.RimConvergence.defCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthDeficit.lean:55:0: 'Rhombus.RimConvergence.defPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthDeficit.lean:56:0: 'Rhombus.RimConvergence.defGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2998/3117] Built FiniteShift (1.7s)
+info: submission/FiniteShift.lean:64:0: 'Rhombus.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteShift.lean:65:0: 'Rhombus.arcIntCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteShift.lean:66:0: 'Rhombus.RimConvergence.defMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiniteShift.lean:67:0: 'Rhombus.RimConvergence.finiteShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2999/3117] Built SlopeDifference (1.7s)
+info: submission/SlopeDifference.lean:63:0: 'Rhombus.shiftLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SlopeDifference.lean:64:0: 'Rhombus.rightPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SlopeDifference.lean:65:0: 'Rhombus.RimConvergence.slopeDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3000/3117] Built RimReduction (1.5s)
+info: submission/RimReduction.lean:50:0: 'Rhombus.RimConvergence.localConstancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimReduction.lean:51:0: 'Rhombus.Efficient.rimLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3001/3117] Built SliceImports (1.4s)
+warning: submission/SliceImports.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/SliceImports.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/SliceImports.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/SliceImports.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/SliceImports.lean: imports `Mathlib.MeasureTheory.Integral.Layercake` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3002/3117] Built Quarter (1.7s)
+info: submission/Quarter.lean:52:0: 'Rhombus.trigPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Quarter.lean:53:0: 'Rhombus.turnAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Quarter.lean:54:0: 'Rhombus.kernelIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3003/3117] Built ClosedVariation (1.6s)
+info: submission/ClosedVariation.lean:57:0: 'Rhombus.variationInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ClosedVariation.lean:58:0: 'Rhombus.closedVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ClosedVariation.lean:59:0: 'Rhombus.RimConvergence.vCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ClosedVariation.lean:60:0: 'Rhombus.RimConvergence.projVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3004/3117] Built DepthSets (1.9s)
+info: submission/DepthSets.lean:81:0: 'Rhombus.levelClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthSets.lean:82:0: 'Rhombus.levelConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthSets.lean:83:0: 'Rhombus.levelBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthSets.lean:84:0: 'Rhombus.RimConvergence.levelCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthSets.lean:85:0: 'Rhombus.RimConvergence.levelEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthSets.lean:86:0: 'Rhombus.RimConvergence.roll' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthSets.lean:87:0: 'Rhombus.RimConvergence.projPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3005/3117] Built Widths (1.6s)
+info: submission/Widths.lean:63:0: 'Rhombus.RimConvergence.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Widths.lean:64:0: 'Rhombus.sqrtFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Widths.lean:65:0: 'Rhombus.fivePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Widths.lean:66:0: 'Rhombus.radiusPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Widths.lean:67:0: 'Rhombus.radiusEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Widths.lean:68:0: 'Rhombus.radiusSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Widths.lean:69:0: 'Rhombus.RimConvergence.levelWall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Widths.lean:70:0: 'Rhombus.RimConvergence.levelRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3006/3117] Built AngleBudget (1.6s)
+info: submission/AngleBudget.lean:63:0: 'Rhombus.absSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AngleBudget.lean:64:0: 'Rhombus.RimConvergence.costIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AngleBudget.lean:65:0: 'Rhombus.RimConvergence.budgetEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3007/3117] Built MeanBudget (1.5s)
+info: submission/MeanBudget.lean:59:0: 'Rhombus.RimConvergence.costInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MeanBudget.lean:60:0: 'Rhombus.RimConvergence.budgetInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MeanBudget.lean:61:0: 'Rhombus.RimConvergence.meanBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MeanBudget.lean:62:0: 'Rhombus.RimConvergence.minBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3008/3117] Built FiberArea (1.6s)
+info: submission/FiberArea.lean:65:0: 'Rhombus.spanIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiberArea.lean:66:0: 'Rhombus.compactFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiberArea.lean:67:0: 'Rhombus.spanWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FiberArea.lean:68:0: 'Rhombus.centeredSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3009/3117] Built PairedArea (1.6s)
+info: submission/PairedArea.lean:55:0: 'Rhombus.pairedInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PairedArea.lean:56:0: 'Rhombus.pairedArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PairedArea.lean:57:0: 'Rhombus.pairedPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3010/3117] Built SliceBounds (1.7s)
+info: submission/SliceBounds.lean:60:0: 'Rhombus.RimConvergence.spanAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SliceBounds.lean:61:0: 'Rhombus.RimConvergence.spanWall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SliceBounds.lean:62:0: 'Rhombus.RimConvergence.slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3011/3117] Built AngleChange (1.7s)
+info: submission/AngleChange.lean:59:0: 'Rhombus.weakIntervalMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AngleChange.lean:60:0: 'Rhombus.cosChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AngleChange.lean:61:0: 'Rhombus.Slices.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3012/3117] Built SplitIntegral (1.8s)
+info: submission/SplitIntegral.lean:62:0: 'Rhombus.Slices.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SplitIntegral.lean:63:0: 'Rhombus.splitAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SplitIntegral.lean:64:0: 'Rhombus.Slices.twoArcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SplitIntegral.lean:65:0: 'Rhombus.Slices.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3013/3117] Built SharpSlices (1.6s)
+info: submission/SharpSlices.lean:54:0: 'Rhombus.Slices.diskBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SharpSlices.lean:55:0: 'Rhombus.Slices.wallBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SharpSlices.lean:56:0: 'Rhombus.Slices.template' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SharpSlices.lean:57:0: 'Rhombus.Slices.roundBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3014/3117] Built DepthLayer (1.7s)
+info: submission/DepthLayer.lean:71:0: 'Rhombus.RimConvergence.layerMeas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthLayer.lean:72:0: 'Rhombus.RimConvergence.layerInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthLayer.lean:73:0: 'Rhombus.RimConvergence.verticalLayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DepthLayer.lean:74:0: 'Rhombus.RimConvergence.horizontalLayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3015/3117] Built LayerIntegral (1.6s)
+info: submission/LayerIntegral.lean:60:0: 'Rhombus.RimConvergence.areaInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LayerIntegral.lean:61:0: 'Rhombus.RimConvergence.layerCake' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LayerIntegral.lean:62:0: 'Rhombus.RimConvergence.atDepth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LayerIntegral.lean:63:0: 'Rhombus.RimConvergence.layerFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LayerIntegral.lean:64:0: 'Rhombus.RimConvergence.diskPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LayerIntegral.lean:65:0: 'Rhombus.diskLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LayerIntegral.lean:66:0: 'Rhombus.RimConvergence.layerDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LayerIntegral.lean:67:0: 'Rhombus.integrateQuadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3016/3117] Built SectionEstimates (1.8s)
+info: submission/SectionEstimates.lean:53:0: 'Rhombus.RimConvergence.areaDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionEstimates.lean:54:0: 'Rhombus.RimConvergence.areaWall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionEstimates.lean:55:0: 'Rhombus.RimConvergence.areaRound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionEstimates.lean:56:0: 'Rhombus.RimConvergence.diskIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SectionEstimates.lean:57:0: 'Rhombus.RimConvergence.wallIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3017/3117] Built DistanceCost (1.9s)
+info: submission/DistanceCost.lean:71:0: 'Rhombus.RimConvergence.roundIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DistanceCost.lean:72:0: 'Rhombus.RimConvergence.distanceCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DistanceCost.lean:73:0: 'Rhombus.RimConvergence.noDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3018/3117] Built Pyramid (2.2s)
+info: submission/Pyramid.lean:59:0: 'Rhombus.roofContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pyramid.lean:60:0: 'Rhombus.roofPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pyramid.lean:61:0: 'Rhombus.baseIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pyramid.lean:62:0: 'Rhombus.baseInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pyramid.lean:63:0: 'Rhombus.baseCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pyramid.lean:64:0: 'Rhombus.pyramidAdmissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pyramid.lean:65:0: 'Rhombus.roofScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pyramid.lean:66:0: 'Rhombus.baseSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3019/3117] Built PyramidArea (2.3s)
+info: submission/PyramidArea.lean:59:0: 'Rhombus.fiberLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidArea.lean:60:0: 'Rhombus.spanLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidArea.lean:61:0: 'Rhombus.basePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidArea.lean:62:0: 'Rhombus.baseArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3020/3117] Built PyramidMass (1.6s)
+info: submission/PyramidMass.lean:62:0: 'Rhombus.pyramidSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidMass.lean:63:0: 'Rhombus.pyramidLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidMass.lean:64:0: 'Rhombus.pyramidMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3021/3117] Built PyramidChain (1.8s)
+info: submission/PyramidChain.lean:55:0: 'Rhombus.mirrorChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidChain.lean:56:0: 'Rhombus.flipX' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidChain.lean:57:0: 'Rhombus.flipY' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidChain.lean:58:0: 'Rhombus.pyramidEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3022/3117] Built PyramidTest (1.0s)
+info: submission/PyramidTest.lean:60:0: 'Rhombus.roofBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidTest.lean:61:0: 'Rhombus.pyramidQuarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidTest.lean:62:0: 'Rhombus.pyramidTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidTest.lean:63:0: 'Rhombus.optimumLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidTest.lean:64:0: 'Rhombus.RimConvergence.freeSlopeVaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PyramidTest.lean:65:0: 'Rhombus.RimConvergence.notCubicLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3023/3117] Built UnorderedRim (1.6s)
+info: submission/UnorderedRim.lean:104:0: 'Rhombus.PreRim.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/UnorderedRim.lean:105:0: 'Rhombus.PreRim.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/UnorderedRim.lean:106:0: 'Rhombus.PreRim.toChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/UnorderedRim.lean:107:0: 'Rhombus.PreRim.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/UnorderedRim.lean:108:0: 'Rhombus.PreRim.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3024/3117] Built Semicircle (1.5s)
+info: submission/Semicircle.lean:43:0: 'Rhombus.AngleStep.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3025/3117] Built ArcCoordinates (1.7s)
+info: submission/ArcCoordinates.lean:57:0: 'Rhombus.PreRim.chartSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcCoordinates.lean:58:0: 'Rhombus.PreRim.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcCoordinates.lean:59:0: 'Rhombus.FixedOn.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcCoordinates.lean:60:0: 'Rhombus.PreRim.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ArcCoordinates.lean:61:0: 'Rhombus.PreRim.chartInterpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3026/3117] Built ForcedOrder (1.6s)
+info: submission/ForcedOrder.lean:62:0: 'Rhombus.PreRim.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ForcedOrder.lean:63:0: 'Rhombus.PreRim.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ForcedOrder.lean:64:0: 'Rhombus.PreRim.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3027/3117] Built TracePiece (1.5s)
+info: submission/TracePiece.lean:71:0: 'Rhombus.Piece.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TracePiece.lean:72:0: 'Rhombus.Fits.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TracePiece.lean:73:0: 'Rhombus.FixedOn.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TracePiece.lean:74:0: 'Rhombus.Fits.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TracePiece.lean:75:0: 'Rhombus.Piece.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3028/3117] Built Stitch (1.6s)
+info: submission/Stitch.lean:67:0: 'Rhombus.Piece.concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Stitch.lean:68:0: 'Rhombus.fitLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Stitch.lean:69:0: 'Rhombus.fitRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Stitch.lean:70:0: 'Rhombus.realizable.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3029/3117] Built LineTrace (1.6s)
+info: submission/LineTrace.lean:56:0: 'Rhombus.lineSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LineTrace.lean:57:0: 'Rhombus.lineRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LineTrace.lean:58:0: 'Rhombus.lineMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3030/3117] Built ChainLength (1.8s)
+info: submission/ChainLength.lean:64:0: 'Rhombus.linePiece' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainLength.lean:65:0: 'Rhombus.Chain.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ChainLength.lean:66:0: 'Rhombus.Chain.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3031/3117] Built RepeatRun (1.8s)
+info: submission/RepeatRun.lean:72:0: 'Rhombus.shiftFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatRun.lean:73:0: 'Rhombus.Cycle.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatRun.lean:74:0: 'Rhombus.Cycle.doubleRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatRun.lean:75:0: 'Rhombus.Cycle.shortRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatRun.lean:76:0: 'Rhombus.Cycle.fullRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3032/3117] Built RepeatPiece (1.6s)
+info: submission/RepeatPiece.lean:67:0: 'Rhombus.wrapMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatPiece.lean:68:0: 'Rhombus.wrapSelf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatPiece.lean:69:0: 'Rhombus.wrapPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatPiece.lean:70:0: 'Rhombus.wrapStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatPiece.lean:71:0: 'Rhombus.Piece.repeatFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatPiece.lean:72:0: 'Rhombus.Piece.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatPiece.lean:73:0: 'Rhombus.plateConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RepeatPiece.lean:74:0: 'Rhombus.hullPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3033/3117] Built RimFromChain (1.6s)
+info: submission/RimFromChain.lean:52:0: 'Rhombus.Piece.toPreRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimFromChain.lean:53:0: 'Rhombus.PlateFunction.scaleBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimFromChain.lean:54:0: 'Rhombus.highTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3034/3117] Built ExtremalCurve (1.7s)
+info: submission/ExtremalCurve.lean:47:0: 'Rhombus.efficientExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ExtremalCurve.lean:48:0: 'Rhombus.extremalExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ExtremalCurve.lean:49:0: 'Rhombus.extremalStructure' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3035/3117] Built FoldMesh (1.6s)
+ℹ [3036/3117] Built CapVolume (1.8s)
+info: submission/CapVolume.lean:60:0: 'Rhombus.facesClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CapVolume.lean:61:0: 'Rhombus.Cap.baseCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CapVolume.lean:62:0: 'Rhombus.Cap.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CapVolume.lean:63:0: 'Rhombus.Cap.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CapVolume.lean:64:0: 'Rhombus.Cap.massPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3037/3117] Built PanelSupport (1.7s)
+info: submission/PanelSupport.lean:56:0: 'Rhombus.moveWithin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PanelSupport.lean:57:0: 'Rhombus.Plane.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PanelSupport.lean:58:0: 'Rhombus.Cap.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PanelSupport.lean:59:0: 'Rhombus.positiveLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PanelSupport.lean:60:0: 'Rhombus.Polygon.strictSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PanelSupport.lean:61:0: 'Rhombus.Cap.rimZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3038/3117] Built FoldIdentity (1.7s)
+info: submission/FoldIdentity.lean:51:0: 'Rhombus.Face.lenPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FoldIdentity.lean:52:0: 'Rhombus.Face.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FoldIdentity.lean:53:0: 'Rhombus.Face.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FoldIdentity.lean:54:0: 'Rhombus.Face.absoluteFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FoldIdentity.lean:55:0: 'Rhombus.Face.linearJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FoldIdentity.lean:56:0: 'Rhombus.Face.rimLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3039/3117] Built FluxSigns (1.5s)
+info: submission/FluxSigns.lean:59:0: 'Rhombus.Cap.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FluxSigns.lean:60:0: 'Rhombus.Cap.hingeSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FluxSigns.lean:61:0: 'Rhombus.Cap.edgeSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FluxSigns.lean:62:0: 'Rhombus.Cap.edgePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3040/3117] Built FluxBalance (1.5s)
+info: submission/FluxBalance.lean:68:0: 'Rhombus.Walk.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FluxBalance.lean:69:0: 'Rhombus.Cap.panelSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FluxBalance.lean:70:0: 'Rhombus.Cap.totalFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FluxBalance.lean:71:0: 'Rhombus.Cap.innerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FluxBalance.lean:72:0: 'Rhombus.Cap.outerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FluxBalance.lean:73:0: 'Rhombus.Cap.costIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3041/3117] Built CapChain (1.5s)
+info: submission/CapChain.lean:66:0: 'Rhombus.Cap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CapChain.lean:67:0: 'Rhombus.Walk.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CapChain.lean:68:0: 'Rhombus.Cap.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CapChain.lean:69:0: 'Rhombus.Cap.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CapChain.lean:70:0: 'Rhombus.Cap.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CapChain.lean:71:0: 'Rhombus.capBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3042/3117] Built Diamond (2.3s)
+info: submission/Diamond.lean:65:0: 'Rhombus.strictInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Diamond.lean:66:0: 'Rhombus.Example.baseEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Diamond.lean:67:0: 'Rhombus.Example.diamond' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Diamond.lean:68:0: 'Rhombus.Example.diamondPlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3043/3117] Built DiamondTent (1.5s)
+info: submission/DiamondTent.lean:71:0: 'Rhombus.Example.tentConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DiamondTent.lean:72:0: 'Rhombus.Example.tentZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DiamondTent.lean:73:0: 'Rhombus.Example.tentOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DiamondTent.lean:74:0: 'Rhombus.Example.sectorWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DiamondTent.lean:75:0: 'Rhombus.Example.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3044/3117] Built TentPanels (1.0s)
+info: submission/TentPanels.lean:87:0: 'Rhombus.Example.sectorP' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TentPanels.lean:88:0: 'Rhombus.Example.sectorQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TentPanels.lean:89:0: 'Rhombus.Example.sectorR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TentPanels.lean:90:0: 'Rhombus.Example.sectorS' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3045/3117] Built TentCap (2.3s)
+info: submission/TentCap.lean:73:0: 'Rhombus.Example.checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TentCap.lean:74:0: 'Rhombus.Example.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TentCap.lean:75:0: 'Rhombus.Example.interiorTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TentCap.lean:76:0: 'Rhombus.Example.pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TentCap.lean:77:0: 'Rhombus.Example.capValueLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3046/3117] Built SmoothImports (1.4s)
+warning: submission/SmoothImports.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/SmoothImports.lean: imports `Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/SmoothImports.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3047/3117] Built SmoothPlate (1.8s)
+info: submission/SmoothPlate.lean:68:0: 'Rhombus.openPlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmoothPlate.lean:69:0: 'Rhombus.Form.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmoothPlate.lean:70:0: 'Rhombus.Form.maxNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmoothPlate.lean:71:0: 'Rhombus.SmoothField.dirField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmoothPlate.lean:72:0: 'Rhombus.SmoothField.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmoothPlate.lean:73:0: 'Rhombus.SmoothField.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3048/3117] Built HessianIntegral (1.9s)
+info: submission/HessianIntegral.lean:71:0: 'Rhombus.SmoothField.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HessianIntegral.lean:72:0: 'Rhombus.SmoothField.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HessianIntegral.lean:73:0: 'Rhombus.SmoothField.energyCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HessianIntegral.lean:74:0: 'Rhombus.energySupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HessianIntegral.lean:75:0: 'Rhombus.SmoothField.energyInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HessianIntegral.lean:76:0: 'Rhombus.TestVelocity.energyOnPlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HessianIntegral.lean:77:0: 'Rhombus.SmoothField.zeroIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/HessianIntegral.lean:78:0: 'Rhombus.SmoothField.traceZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3049/3117] Built Pressure (1.7s)
+info: submission/Pressure.lean:63:0: 'Rhombus.energyNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pressure.lean:64:0: 'Rhombus.testExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pressure.lean:65:0: 'Rhombus.ratioPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pressure.lean:66:0: 'Rhombus.pressureNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pressure.lean:67:0: 'Rhombus.TestVelocity.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pressure.lean:68:0: 'Rhombus.smoothLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pressure.lean:69:0: 'Rhombus.massCompress' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pressure.lean:70:0: 'Rhombus.SmoothField.compressField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Pressure.lean:71:0: 'Rhombus.SmoothField.compressGrad' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3050/3117] Built ScaleEnergy (1.5s)
+info: submission/ScaleEnergy.lean:75:0: 'Rhombus.Form.scaleNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ScaleEnergy.lean:76:0: 'Rhombus.SmoothField.compressSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ScaleEnergy.lean:77:0: 'Rhombus.SmoothField.compressHess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ScaleEnergy.lean:78:0: 'Rhombus.SmoothField.compressEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ScaleEnergy.lean:79:0: 'Rhombus.SmoothField.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ScaleEnergy.lean:80:0: 'Rhombus.SmoothField.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3051/3117] Built ExitImports (1.4s)
+warning: submission/ExitImports.lean: imports `Mathlib.MeasureTheory.Function.Jacobian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/ExitImports.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/ExitImports.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3052/3117] Built RayChart (1.7s)
+info: submission/RayChart.lean:81:0: 'Rhombus.RimConvergence.dotCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayChart.lean:82:0: 'Rhombus.RimConvergence.rayCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayChart.lean:83:0: 'Rhombus.RimConvergence.windowMeas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayChart.lean:84:0: 'Rhombus.rayOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayChart.lean:85:0: 'Rhombus.rayBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayChart.lean:86:0: 'Rhombus.RimConvergence.rayLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayChart.lean:87:0: 'Rhombus.RimConvergence.rayInj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayChart.lean:88:0: 'Rhombus.detCoords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayChart.lean:89:0: 'Rhombus.RimConvergence.rayDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayChart.lean:90:0: 'Rhombus.rayDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3053/3117] Built RayCover (1.8s)
+info: submission/RayCover.lean:61:0: 'Rhombus.gapFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayCover.lean:62:0: 'Rhombus.RimConvergence.bodyOfPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayCover.lean:63:0: 'Rhombus.RimConvergence.rayCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayCover.lean:64:0: 'Rhombus.RimConvergence.gapCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3054/3117] Built RayGap (1.7s)
+info: submission/RayGap.lean:60:0: 'Rhombus.RimConvergence.rayConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayGap.lean:61:0: 'Rhombus.RimConvergence.rayGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayGap.lean:62:0: 'Rhombus.RimConvergence.onWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3055/3117] Built RayIntegral (2.0s)
+info: submission/RayIntegral.lean:78:0: 'Rhombus.hatIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayIntegral.lean:79:0: 'Rhombus.RimConvergence.densityCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayIntegral.lean:80:0: 'Rhombus.RimConvergence.gapCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayIntegral.lean:81:0: 'Rhombus.RimConvergence.windowInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RayIntegral.lean:82:0: 'Rhombus.RimConvergence.rayIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3056/3117] Built ExitEstimate (1.6s)
+info: submission/ExitEstimate.lean:77:0: 'Rhombus.dotFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ExitEstimate.lean:78:0: 'Rhombus.RimConvergence.densityInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ExitEstimate.lean:79:0: 'Rhombus.RimConvergence.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ExitEstimate.lean:80:0: 'Rhombus.RimConvergence.imageMeas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ExitEstimate.lean:81:0: 'Rhombus.RimConvergence.exitEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3057/3117] Built SecondStep (1.6s)
+info: submission/SecondStep.lean:43:0: 'Rhombus.SmoothField.lineDer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SecondStep.lean:44:0: 'Rhombus.SmoothField.stepValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3058/3117] Built ShiftPair (1.7s)
+info: submission/ShiftPair.lean:66:0: 'Rhombus.SmoothField.smallShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftPair.lean:67:0: 'Rhombus.shiftPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftPair.lean:68:0: 'Rhombus.SmoothField.productInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftPair.lean:69:0: 'Rhombus.SmoothField.shiftInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftPair.lean:70:0: 'Rhombus.SmoothField.exchangeStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3059/3117] Built WeakBound (1.8s)
+info: submission/WeakBound.lean:75:0: 'Rhombus.RimConvergence.relaxedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/WeakBound.lean:76:0: 'Rhombus.RimConvergence.weakBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3060/3117] Built FormOrder (1.6s)
+info: submission/FormOrder.lean:58:0: 'Rhombus.SmoothField.evalHess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FormOrder.lean:59:0: 'Rhombus.Form.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FormOrder.lean:60:0: 'Rhombus.Form.energyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3061/3117] Built BoundaryWork (1.5s)
+info: submission/BoundaryWork.lean:50:0: 'Rhombus.RimConvergence.boundaryCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryWork.lean:51:0: 'Rhombus.RimConvergence.boundarySum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryWork.lean:52:0: 'Rhombus.RimConvergence.boundaryNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryWork.lean:53:0: 'Rhombus.RimConvergence.localEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3062/3117] Built Blur (1.8s)
+info: submission/Blur.lean:61:0: 'Rhombus.PlateFunction.supportBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Blur.lean:62:0: 'Rhombus.PlateFunction.blurField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Blur.lean:63:0: 'Rhombus.PlateFunction.blurMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Blur.lean:64:0: 'Rhombus.PlateFunction.blurDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Blur.lean:65:0: 'Rhombus.SmoothField.reflectField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Blur.lean:66:0: 'Rhombus.SmoothField.reflectDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3063/3117] Built BlurEnergy (1.6s)
+info: submission/BlurEnergy.lean:70:0: 'Rhombus.SmoothField.reflectSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BlurEnergy.lean:71:0: 'Rhombus.PlateFunction.blurHess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BlurEnergy.lean:72:0: 'Rhombus.RimConvergence.rimSpreadInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BlurEnergy.lean:73:0: 'Rhombus.RimConvergence.blurEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3064/3117] Built PressureUpper (1.7s)
+info: submission/PressureUpper.lean:64:0: 'Rhombus.tinyKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PressureUpper.lean:65:0: 'Rhombus.PlateFunction.blurSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PressureUpper.lean:66:0: 'Rhombus.RimConvergence.pressureApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PressureUpper.lean:67:0: 'Rhombus.pressureUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PressureUpper.lean:68:0: 'Rhombus.pressureComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3065/3117] Built PositiveForm (1.6s)
+info: submission/PositiveForm.lean:66:0: 'Rhombus.Form.positive.xx' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PositiveForm.lean:67:0: 'Rhombus.Form.positive.yy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PositiveForm.lean:68:0: 'Rhombus.Form.positive.tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PositiveForm.lean:69:0: 'Rhombus.Form.positive.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PositiveForm.lean:70:0: 'Rhombus.Form.positive.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PositiveForm.lean:71:0: 'Rhombus.Form.positive.mixLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3066/3117] Built Cancellation (1.5s)
+info: submission/Cancellation.lean:43:0: 'Rhombus.Form.positive.radBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Cancellation.lean:44:0: 'Rhombus.Form.positive.normBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Cancellation.lean:45:0: 'Rhombus.Form.positive.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Cancellation.lean:46:0: 'Rhombus.Form.positive.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Cancellation.lean:47:0: 'Rhombus.Form.positive.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3067/3117] Built BoundaryMatrix (1.6s)
+info: submission/BoundaryMatrix.lean:73:0: 'Rhombus.RimConvergence.boundaryTraceSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryMatrix.lean:74:0: 'Rhombus.RimConvergence.boundaryEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryMatrix.lean:75:0: 'Rhombus.Form.minusEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/BoundaryMatrix.lean:76:0: 'Rhombus.RimConvergence.splitHess' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3068/3117] Built GlobalSlack (1.8s)
+info: submission/GlobalSlack.lean:65:0: 'Rhombus.RimConvergence.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GlobalSlack.lean:66:0: 'Rhombus.RimConvergence.globalSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/GlobalSlack.lean:67:0: 'Rhombus.strictOfExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3069/3117] Built ComparisonResult (1.5s)
+info: submission/ComparisonResult.lean:38:0: 'Rhombus.pressureLt63' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ComparisonResult.lean:39:0: 'Rhombus.pressureBetween' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ComparisonResult.lean:40:0: 'Rhombus.equalityConsequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3070/3117] Built SegmentMean (1.9s)
+info: submission/SegmentMean.lean:64:0: 'Rhombus.alongInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SegmentMean.lean:65:0: 'Rhombus.alongCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SegmentMean.lean:66:0: 'Rhombus.alongDer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SegmentMean.lean:67:0: 'Rhombus.alongSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3071/3117] Built SmoothSweep (1.9s)
+info: submission/SmoothSweep.lean:63:0: 'Rhombus.alongCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmoothSweep.lean:64:0: 'Rhombus.SmoothField.alongField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmoothSweep.lean:65:0: 'Rhombus.SmoothField.sweepField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmoothSweep.lean:66:0: 'Rhombus.SmoothField.alongDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmoothSweep.lean:67:0: 'Rhombus.SmoothField.sweepDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SmoothSweep.lean:68:0: 'Rhombus.sweepNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3072/3117] Built PathMoment (2.1s)
+info: submission/PathMoment.lean:55:0: 'Rhombus.momentZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PathMoment.lean:56:0: 'Rhombus.momentInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PathMoment.lean:57:0: 'Rhombus.momentCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PathMoment.lean:58:0: 'Rhombus.momentStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3073/3117] Built MomentTaylor (1.7s)
+info: submission/MomentTaylor.lean:69:0: 'Rhombus.sizePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentTaylor.lean:70:0: 'Rhombus.Form.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentTaylor.lean:71:0: 'Rhombus.SmoothField.crossHess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentTaylor.lean:72:0: 'Rhombus.dirNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentTaylor.lean:73:0: 'Rhombus.SmoothField.meanShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentTaylor.lean:74:0: 'Rhombus.SmoothField.meanTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentTaylor.lean:75:0: 'Rhombus.SmoothField.sweepTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentTaylor.lean:76:0: 'Rhombus.SmoothField.sweepFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3074/3117] Built Bending (1.9s)
+info: submission/Bending.lean:82:0: 'Rhombus.Form.traceEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Bending.lean:83:0: 'Rhombus.Form.positive.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Bending.lean:84:0: 'Rhombus.Form.positive.crossBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Bending.lean:85:0: 'Rhombus.Form.positive.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Bending.lean:86:0: 'Rhombus.Regular.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Bending.lean:87:0: 'Rhombus.Regular.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Bending.lean:88:0: 'Rhombus.SmoothField.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3075/3117] Built RimBending (1.6s)
+info: submission/RimBending.lean:64:0: 'Rhombus.Regular.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimBending.lean:65:0: 'Rhombus.RimConvergence.pairRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RimBending.lean:66:0: 'Rhombus.RimConvergence.bending' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3076/3117] Built CompactField (1.7s)
+info: submission/CompactField.lean:80:0: 'Rhombus.Supported.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:81:0: 'Rhombus.Supported.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:82:0: 'Rhombus.Supported.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:83:0: 'Rhombus.Supported.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:84:0: 'Rhombus.Supported.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:85:0: 'Rhombus.Supported.abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:86:0: 'Rhombus.Supported.mom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:87:0: 'Rhombus.Supported.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:88:0: 'Rhombus.Supported.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:89:0: 'Rhombus.Supported.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:90:0: 'Rhombus.Regular.ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:91:0: 'Rhombus.Regular.bil' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:92:0: 'Rhombus.Regular.tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/CompactField.lean:93:0: 'Rhombus.SmoothField.cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3077/3117] Built PaidTrace (1.6s)
+info: submission/PaidTrace.lean:71:0: 'Rhombus.Bending.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PaidTrace.lean:72:0: 'Rhombus.Bending.totalPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PaidTrace.lean:73:0: 'Rhombus.Bending.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PaidTrace.lean:74:0: 'Rhombus.Bending.totalMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PaidTrace.lean:75:0: 'Rhombus.Bending.leftover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PaidTrace.lean:76:0: 'Rhombus.Bending.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PaidTrace.lean:77:0: 'Rhombus.RimConvergence.initialCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3078/3117] Built ShiftIntegral (1.7s)
+info: submission/ShiftIntegral.lean:73:0: 'Rhombus.Supported.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftIntegral.lean:74:0: 'Rhombus.Supported.massLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftIntegral.lean:75:0: 'Rhombus.Supported.massMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftIntegral.lean:76:0: 'Rhombus.Supported.jointMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftIntegral.lean:77:0: 'Rhombus.Supported.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftIntegral.lean:78:0: 'Rhombus.Supported.shiftMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3079/3117] Built LocalMask (2.2s)
+info: submission/LocalMask.lean:98:0: 'Rhombus.maxSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:99:0: 'Rhombus.dirBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:100:0: 'Rhombus.SmoothField.hessBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:101:0: 'Rhombus.Mask.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:102:0: 'Rhombus.Mask.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:103:0: 'Rhombus.Mask.feePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:104:0: 'Rhombus.Mask.feeCC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:105:0: 'Rhombus.Mask.feeCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:106:0: 'Rhombus.Mask.feeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:107:0: 'Rhombus.Mask.dWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:108:0: 'Rhombus.Form.entryBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalMask.lean:109:0: 'Rhombus.Mask.secondBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3080/3117] Built MaskEstimates (1.9s)
+info: submission/MaskEstimates.lean:75:0: 'Rhombus.dirComponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MaskEstimates.lean:76:0: 'Rhombus.Mask.firstBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MaskEstimates.lean:77:0: 'Rhombus.dirHere' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MaskEstimates.lean:78:0: 'Rhombus.hessHere' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MaskEstimates.lean:79:0: 'Rhombus.Mask.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MaskEstimates.lean:80:0: 'Rhombus.Mask.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3081/3117] Built SweptForm (2.4s)
+info: submission/SweptForm.lean:77:0: 'Rhombus.Regular.bandCC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SweptForm.lean:78:0: 'Rhombus.bandIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SweptForm.lean:79:0: 'Rhombus.bandPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3082/3117] Built Polarization (2.1s)
+info: submission/Polarization.lean:74:0: 'Rhombus.assembleEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Polarization.lean:75:0: 'Rhombus.Form.threeEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Polarization.lean:76:0: 'Rhombus.alongThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Polarization.lean:77:0: 'Rhombus.crossParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Polarization.lean:78:0: 'Rhombus.bandThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Polarization.lean:79:0: 'Rhombus.upgradeEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3083/3117] Built Splice (1.7s)
+info: submission/Splice.lean:82:0: 'Rhombus.SmoothField.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Splice.lean:83:0: 'Rhombus.SmoothField.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Splice.lean:84:0: 'Rhombus.SmoothField.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Splice.lean:85:0: 'Rhombus.SmoothField.dirAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Splice.lean:86:0: 'Rhombus.SmoothField.dirSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Splice.lean:87:0: 'Rhombus.SmoothField.dirMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Splice.lean:88:0: 'Rhombus.SmoothField.spliceField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Splice.lean:89:0: 'Rhombus.spliceSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/Splice.lean:90:0: 'Rhombus.SmoothField.spliceDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3084/3117] Built SpliceSplit (1.7s)
+info: submission/SpliceSplit.lean:78:0: 'Rhombus.Regular.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpliceSplit.lean:79:0: 'Rhombus.upgradePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpliceSplit.lean:80:0: 'Rhombus.momentSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpliceSplit.lean:81:0: 'Rhombus.alongSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpliceSplit.lean:82:0: 'Rhombus.Form.crossSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpliceSplit.lean:83:0: 'Rhombus.Bending.updated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpliceSplit.lean:84:0: 'Rhombus.Form.eq_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpliceSplit.lean:85:0: 'Rhombus.Bending.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3085/3117] Built MomentEstimates (1.8s)
+info: submission/MomentEstimates.lean:68:0: 'Rhombus.momentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentEstimates.lean:69:0: 'Rhombus.sizeNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentEstimates.lean:70:0: 'Rhombus.sizeScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentEstimates.lean:71:0: 'Rhombus.Mask.sweepClose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentEstimates.lean:72:0: 'Rhombus.Form.crossScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MomentEstimates.lean:73:0: 'Rhombus.Mask.mixedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3086/3117] Built ShiftBounds (1.7s)
+info: submission/ShiftBounds.lean:67:0: 'Rhombus.dirScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftBounds.lean:68:0: 'Rhombus.Mask.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftBounds.lean:69:0: 'Rhombus.Form.positive.crossUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftBounds.lean:70:0: 'Rhombus.Form.crossNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ShiftBounds.lean:71:0: 'Rhombus.Mask.crossCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3087/3117] Built AdjointBand (1.8s)
+info: submission/AdjointBand.lean:82:0: 'Rhombus.Regular.adjCC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AdjointBand.lean:83:0: 'Rhombus.swapLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AdjointBand.lean:84:0: 'Rhombus.massPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AdjointBand.lean:85:0: 'Rhombus.massAvg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AdjointBand.lean:86:0: 'Rhombus.bandSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3088/3117] Built AdjointBound (1.8s)
+info: submission/AdjointBound.lean:75:0: 'Rhombus.swapUpgrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AdjointBound.lean:76:0: 'Rhombus.Mask.feeLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AdjointBound.lean:77:0: 'Rhombus.Mask.hessCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/AdjointBound.lean:78:0: 'Rhombus.adjointBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3089/3117] Built LocalTrace (1.5s)
+info: submission/LocalTrace.lean:56:0: 'Rhombus.evalMassBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalTrace.lean:57:0: 'Rhombus.Regular.trMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalTrace.lean:58:0: 'Rhombus.traceMassBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalTrace.lean:59:0: 'Rhombus.Bending.updateMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3090/3117] Built LocalVolume (1.6s)
+info: submission/LocalVolume.lean:76:0: 'Rhombus.splicePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalVolume.lean:77:0: 'Rhombus.spliceMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalVolume.lean:78:0: 'Rhombus.spliceLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalVolume.lean:79:0: 'Rhombus.bandFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalVolume.lean:80:0: 'Rhombus.updateFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3091/3117] Built DoubleSplice (1.7s)
+info: submission/DoubleSplice.lean:64:0: 'Rhombus.sizeX' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DoubleSplice.lean:65:0: 'Rhombus.sizeY' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DoubleSplice.lean:66:0: 'Rhombus.Bending.patchField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DoubleSplice.lean:67:0: 'Rhombus.Bending.patchUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DoubleSplice.lean:68:0: 'Rhombus.Bending.patchLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DoubleSplice.lean:69:0: 'Rhombus.patchSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3092/3117] Built PatchEquality (1.7s)
+info: submission/PatchEquality.lean:69:0: 'Rhombus.shiftDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PatchEquality.lean:70:0: 'Rhombus.sweepCongr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PatchEquality.lean:71:0: 'Rhombus.patchEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PatchEquality.lean:72:0: 'Rhombus.assembleSelf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PatchEquality.lean:73:0: 'Rhombus.patchEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3093/3117] Built LocalSlack (2.4s)
+info: submission/LocalSlack.lean:69:0: 'Rhombus.blurPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalSlack.lean:70:0: 'Rhombus.feeArithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/LocalSlack.lean:71:0: 'Rhombus.RimConvergence.localSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3094/3117] Built SquareMean (1.6s)
+info: submission/SquareMean.lean:60:0: 'Rhombus.sqBoxMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareMean.lean:61:0: 'Rhombus.sqBoxCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareMean.lean:62:0: 'Rhombus.sqBoxArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareMean.lean:63:0: 'Rhombus.alongAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareMean.lean:64:0: 'Rhombus.sweepAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3095/3117] Built SquareIntegral (1.6s)
+info: submission/SquareIntegral.lean:64:0: 'Rhombus.sweepContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareIntegral.lean:65:0: 'Rhombus.sweepRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareIntegral.lean:66:0: 'Rhombus.sweepCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareIntegral.lean:67:0: 'Rhombus.squareIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareIntegral.lean:68:0: 'Rhombus.swapSweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3096/3117] Built TinySmooth (1.7s)
+info: submission/TinySmooth.lean:78:0: 'Rhombus.chooseKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TinySmooth.lean:79:0: 'Rhombus.kernelRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TinySmooth.lean:80:0: 'Rhombus.UnitKernel.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TinySmooth.lean:81:0: 'Rhombus.UnitKernel.lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TinySmooth.lean:82:0: 'Rhombus.UnitKernel.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3097/3117] Built TraceControl (1.8s)
+info: submission/TraceControl.lean:72:0: 'Rhombus.alongBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TraceControl.lean:73:0: 'Rhombus.sweepBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TraceControl.lean:74:0: 'Rhombus.SmoothField.sweepBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TraceControl.lean:75:0: 'Rhombus.SmoothField.trLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3098/3117] Built SquareTransfer (1.6s)
+info: submission/SquareTransfer.lean:64:0: 'Rhombus.squareCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareTransfer.lean:65:0: 'Rhombus.sweepPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareTransfer.lean:66:0: 'Rhombus.squareSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareTransfer.lean:67:0: 'Rhombus.patchTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SquareTransfer.lean:68:0: 'Rhombus.Bending.traceDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3099/3117] Built SpreadMean (1.7s)
+info: submission/SpreadMean.lean:82:0: 'Rhombus.RimConvergence.factorCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpreadMean.lean:83:0: 'Rhombus.RimConvergence.layCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpreadMean.lean:84:0: 'Rhombus.RimConvergence.shiftLay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpreadMean.lean:85:0: 'Rhombus.RimConvergence.sweepLay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpreadMean.lean:86:0: 'Rhombus.RimConvergence.outerEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpreadMean.lean:87:0: 'Rhombus.RimConvergence.patchOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3100/3117] Built MixIntegral (1.7s)
+info: submission/MixIntegral.lean:74:0: 'Rhombus.RimConvergence.lineCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MixIntegral.lean:75:0: 'Rhombus.RimConvergence.normalCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MixIntegral.lean:76:0: 'Rhombus.RimConvergence.layInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MixIntegral.lean:77:0: 'Rhombus.RimConvergence.outerTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MixIntegral.lean:78:0: 'Rhombus.RimConvergence.mixOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/MixIntegral.lean:79:0: 'Rhombus.Form.positive.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3101/3117] Built SpreadKernel (1.7s)
+info: submission/SpreadKernel.lean:84:0: 'Rhombus.UnitKernel.meanField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpreadKernel.lean:85:0: 'Rhombus.UnitKernel.meanPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpreadKernel.lean:86:0: 'Rhombus.UnitKernel.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpreadKernel.lean:87:0: 'Rhombus.UnitKernel.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpreadKernel.lean:88:0: 'Rhombus.RimConvergence.nearNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SpreadKernel.lean:89:0: 'Rhombus.RimConvergence.mixLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3102/3117] Built TraceLower (2.2s)
+info: submission/TraceLower.lean:87:0: 'Rhombus.RimConvergence.speedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TraceLower.lean:88:0: 'Rhombus.smallArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TraceLower.lean:89:0: 'Rhombus.RimConvergence.outerLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3103/3117] Built TubeImports (1.3s)
+warning: submission/TubeImports.lean: imports `Mathlib.MeasureTheory.Measure.Hausdorff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: submission/TubeImports.lean: imports `Mathlib.MeasureTheory.Measure.Haar.Unique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3104/3117] Built InverseArea (1.6s)
+info: submission/InverseArea.lean:72:0: 'Rhombus.planeArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/InverseArea.lean:73:0: 'Rhombus.inverseMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/InverseArea.lean:74:0: 'Rhombus.inverseIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3105/3117] Built NormalInverse (2.5s)
+info: submission/NormalInverse.lean:106:0: 'Rhombus.tubeSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalInverse.lean:107:0: 'Rhombus.RimConvergence.tubeCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalInverse.lean:108:0: 'Rhombus.RimConvergence.depthLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalInverse.lean:109:0: 'Rhombus.RimConvergence.normNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalInverse.lean:110:0: 'Rhombus.RimConvergence.nearRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalInverse.lean:111:0: 'Rhombus.RimConvergence.shortBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/NormalInverse.lean:112:0: 'Rhombus.RimConvergence.tubeInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3106/3117] Built DoubleCount (1.7s)
+info: submission/DoubleCount.lean:77:0: 'Rhombus.coveredCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DoubleCount.lean:78:0: 'Rhombus.countArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/DoubleCount.lean:79:0: 'Rhombus.countBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3107/3117] Built TubeCurvature (1.8s)
+info: submission/TubeCurvature.lean:85:0: 'Rhombus.Regular.evalCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TubeCurvature.lean:86:0: 'Rhombus.RimConvergence.bendCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TubeCurvature.lean:87:0: 'Rhombus.insideAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TubeCurvature.lean:88:0: 'Rhombus.RimConvergence.bendCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3108/3117] Built PatchCurvature (1.8s)
+info: submission/PatchCurvature.lean:77:0: 'Rhombus.localCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/PatchCurvature.lean:78:0: 'Rhombus.RimConvergence.patchCurvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3109/3117] Built RegionCost (1.9s)
+info: submission/RegionCost.lean:76:0: 'Rhombus.avgTracePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RegionCost.lean:77:0: 'Rhombus.RimConvergence.regionCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3110/3117] Built TubeEstimate (1.0s)
+info: submission/TubeEstimate.lean:77:0: 'Rhombus.RimConvergence.meanTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TubeEstimate.lean:78:0: 'Rhombus.regionMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/TubeEstimate.lean:79:0: 'Rhombus.RimConvergence.tubeEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3111/3117] Built InwardSlope (1.9s)
+info: submission/InwardSlope.lean:76:0: 'Rhombus.inwardRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/InwardSlope.lean:77:0: 'Rhombus.RimConvergence.inwardLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/InwardSlope.lean:78:0: 'Rhombus.tinyApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3112/3117] Built SecantEstimate (1.0s)
+info: submission/SecantEstimate.lean:73:0: 'Rhombus.secantEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/SecantEstimate.lean:74:0: 'Rhombus.Bending.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3113/3117] Built ThinRegion (1.9s)
+info: submission/ThinRegion.lean:78:0: 'Rhombus.thinCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ThinRegion.lean:79:0: 'Rhombus.evalNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ThinRegion.lean:80:0: 'Rhombus.RimConvergence.thinTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/ThinRegion.lean:81:0: 'Rhombus.RimConvergence.thinIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3114/3117] Built FreeArc (1.0s)
+info: submission/FreeArc.lean:67:0: 'Rhombus.maskAround' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/FreeArc.lean:68:0: 'Rhombus.RimConvergence.chooseArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3115/3117] Built LocalRigidity (1.8s)
+info: submission/LocalRigidity.lean:71:0: 'Rhombus.RimConvergence.cubicOnArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3116/3117] Built RhombusResult (1.3s)
+info: submission/RhombusResult.lean:43:0: 'Rhombus.RimConvergence.forcedCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RhombusResult.lean:44:0: 'Rhombus.strictPressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RhombusResult.lean:45:0: 'Rhombus.pc90969' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submission/RhombusResult.lean:46:0: 'Rhombus.pc90969_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3117 jobs).

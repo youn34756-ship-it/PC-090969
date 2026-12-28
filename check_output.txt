@@ -1,4 +1,487 @@
-lean -j1 -o Distance.olean Distance.lean
+lean -j4 -o Oscillation.olean Oscillation.lean
+'Rhombus.exp_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.log_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ArcImports.olean ArcImports.lean
+lean -j4 -o ArcDeviation.olean ArcDeviation.lean
+'Rhombus.arcSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.arcConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.arcIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.arcDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimGrid.olean RimGrid.lean
+'Rhombus.stepPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.stepSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.tileEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.tileSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.tileSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcControl.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o GridCauchy.olean GridCauchy.lean
+'Rhombus.gridUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcControl.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimCompact.olean RimCompact.lean
+'Rhombus.ArcControl.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ArcTransfer.olean ArcTransfer.lean
+'Rhombus.constArcInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.meanDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.arcCompare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcControl.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o HalfMeans.olean HalfMeans.lean
+'Rhombus.ArcRegular.slopeEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcRegular.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcRegular.mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ArcDerivative.olean ArcDerivative.lean
+'Rhombus.ArcRegular.atPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LipschitzRim.olean LipschitzRim.lean
+'Rhombus.ArcRegular.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimLimit.replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcControl.lipschitzLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimVariance.olean RimVariance.lean
+'Rhombus.arcErrorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.arcGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ShortArcs.olean ShortArcs.lean
+'Rhombus.SmallOscillation.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimPeriod.olean RimPeriod.lean
+'Rhombus.RimLimit.repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmallOscillation.periodicLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimSelection.olean RimSelection.lean
+'Rhombus.SmallOscillation.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimLimit.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimLimit.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimField.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmallOscillation.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimFields.olean RimFields.lean
+'Rhombus.unitNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.rimCompactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimFTC.olean RimFTC.lean
+lean -j4 -o RimPath.olean RimPath.lean
+'Rhombus.RimField.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimField.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pathRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CenteredArc.olean CenteredArc.lean
+'Rhombus.centerVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.logarithmArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o NormalArc.olean NormalArc.lean
+'Rhombus.unitVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PlateImports.olean PlateImports.lean
+lean -j4 -o PlateStrips.olean PlateStrips.lean
+'Rhombus.plateBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.boxCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.plateFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.stripBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SlabArea.olean SlabArea.lean
+'Rhombus.shearSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.slabArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pairCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pairInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PlateMoment.olean PlateMoment.lean
+'Rhombus.plateMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PlatePlanes.olean PlatePlanes.lean
+'Rhombus.pairAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.cuttingPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CenteredNormal.olean CenteredNormal.lean
+'Rhombus.Centered.sizeInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Centered.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Centered.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Centered.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ArcFrame.olean ArcFrame.lean
+'Rhombus.positiveMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.bp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ArcBounds.olean ArcBounds.lean
+'Rhombus.ArcFrame.amgm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.unitMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.sizePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.defectPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.youngAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o DefectControl.olean DefectControl.lean
+'Rhombus.ArcFrame.young' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.absorbSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ArcTrace.olean ArcTrace.lean
+'Rhombus.sweepEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.offsetFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.crossControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ArcCross.olean ArcCross.lean
+'Rhombus.ArcFrame.relMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.residualEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.crossBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SweptBound.olean SweptBound.lean
+'Rhombus.ArcFrame.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.offsetMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o OffsetIntegrable.olean OffsetIntegrable.lean
+'Rhombus.sweepCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ArcFrame.offsetInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CutSupport.olean CutSupport.lean
+'Rhombus.planeIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.slacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.lossPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CutArea.olean CutArea.lean
+'Rhombus.inAffected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.affectedPlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.affectedMeas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.chordCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CutVolume.olean CutVolume.lean
+'Rhombus.PlateFunction.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PlateFunction.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PlateFunction.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.volumeLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Chains.olean Chains.lean
+'Rhombus.Chain.less' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Chain.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.length₁_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.length₁_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.turnBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ChainBounds.olean ChainBounds.lean
+'Rhombus.joinEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Chain.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Chain.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Chain.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ChainOptimum.olean ChainOptimum.lean
+'Rhombus.boxArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PlateFunction.massEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Chain.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ratioBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.optimum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Chain.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TestCap.olean TestCap.lean
+'Rhombus.squarePlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.testAdmissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.squareEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.squareChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.optimum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ChordWork.olean ChordWork.lean
+'Rhombus.endFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.chordEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.chordWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.cutWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ChordDefect.olean ChordDefect.lean
+'Rhombus.SupportedArc.cutBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.absorbProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.oscillation' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimRun.olean RimRun.lean
+'Rhombus.Run.lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.FixedOn.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.FixedOn.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Run.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Run.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Run.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimPeriodic.olean RimPeriodic.lean
+lean -j4 -o PolygonRim.olean PolygonRim.lean
+'Rhombus.Run.gInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PolygonChain.olean PolygonChain.lean
+'Rhombus.PolygonRim.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.toChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PolygonCut.olean PolygonCut.lean
+'Rhombus.PolygonRim.subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.retains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ChainProjection.olean ChainProjection.lean
+'Rhombus.fractionTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Chain.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.forcedInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Chain.confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimDiameter.olean RimDiameter.lean
+'Rhombus.PolygonRim.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.lengthIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.localBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimScale.olean RimScale.lean
+'Rhombus.PolygonRim.smallMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.maxHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.slopeFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o NearOptimal.olean NearOptimal.lean
+'Rhombus.slopeMin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.invBound_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.speedTop_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.speedBase_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PolygonRim.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.NearOptimal.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.NearOptimal.speedMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.NearOptimal.speedMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.NearOptimal.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.NearOptimal.inverseMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PolygonUniform.olean PolygonUniform.lean
+'Rhombus.uniformC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.logMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.NearOptimal.logEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.NearOptimal.logBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.NearOptimal.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.normalTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PolygonVariance.olean PolygonVariance.lean
+'Rhombus.NearOptimal.allThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Efficient.hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimConvergence.olean RimConvergence.lean
+'Rhombus.Efficient.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.speedGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimPosition.olean RimPosition.lean
+'Rhombus.PolygonRim.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LimitSupport.olean LimitSupport.lean
+'Rhombus.fullIcc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.gCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RingEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.oneTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.interiorMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Enclosure.olean Enclosure.lean
+'Rhombus.RimConvergence.halfPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Envelope.olean Envelope.lean
+'Rhombus.toEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.fromEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.envPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.envStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.envSupports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.faceCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.envZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o EnvelopeContinuity.olean EnvelopeContinuity.lean
+'Rhombus.unitAxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pairDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.envLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.plateEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o EnvelopeLimit.olean EnvelopeLimit.lean
+'Rhombus.RimConvergence.pointBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.excessLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o EnvelopeMass.olean EnvelopeMass.lean
+'Rhombus.RimConvergence.massLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.workUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LimitArc.olean LimitArc.lean
+'Rhombus.primitive_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.traced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ApproxPlane.olean ApproxPlane.lean
+'Rhombus.ArcFrame.uniformSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.planeError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.chordPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SupportedArc.inscribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CurveMesh.olean CurveMesh.lean
+'Rhombus.node_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.node_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.node_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.meshOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.meshInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o MeshChain.olean MeshChain.lean
+'Rhombus.RimConvergence.meshEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.meshChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o MeshMass.olean MeshMass.lean
+'Rhombus.PlateFunction.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PlateFunction.lowerMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.meshExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ExactEnvelope.olean ExactEnvelope.lean
+'Rhombus.RimConvergence.envComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Curve.gpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.envelopeExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.interiorPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SlopeRigidity.olean SlopeRigidity.lean
+'Rhombus.RimConvergence.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.periodG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.periodPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FlatInterval.olean FlatInterval.lean
+'Rhombus.RimConvergence.flatBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SupportDirection.olean SupportDirection.lean
+'Rhombus.RimConvergence.pairDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.perpendicular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.unitDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ContactLine.olean ContactLine.lean
+'Rhombus.RimConvergence.sameNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.commonLine.refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.commonLine.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.commonLine.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.commonLine.contactAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.flatEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sideGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ArcOrder.olean ArcOrder.lean
+'Rhombus.sideFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.gapForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.zeroGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.outsideOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.duplicateLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ContactSlope.olean ContactSlope.lean
+'Rhombus.RimConvergence.orderedSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.contactSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ActivePlane.olean ActivePlane.lean
+'Rhombus.RimConvergence.gradCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.supportCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.supportGrad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.activeGrad' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BoundaryTrace.olean BoundaryTrace.lean
+'Rhombus.compactThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.gradAgreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.uniformActive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.boundaryTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RadialDerivative.olean RadialDerivative.lean
+'Rhombus.radialDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.radialConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimCoverage.olean RimCoverage.lean
+'Rhombus.RimConvergence.nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SimpleRim.olean SimpleRim.lean
+'Rhombus.RimConvergence.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.oneCircuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ConvexBody.olean ConvexBody.lean
+'Rhombus.bodyClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pairAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.bodyConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.bodyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.capConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.positiveIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.zeroRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.inPlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.compactBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BoundaryBody.olean BoundaryBody.lean
+'Rhombus.RimConvergence.gradNe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.interiorEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.rimEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.bijectiveRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ShortLift.olean ShortLift.lean
+'Rhombus.sameNode.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.shiftNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.shortLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o InverseArc.olean InverseArc.lean
+'Rhombus.RimConvergence.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.shortInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BoundaryLip.olean BoundaryLip.lean
+'Rhombus.RimConvergence.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.fieldLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.normalLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TangentControl.olean TangentControl.lean
+'Rhombus.RimConvergence.slopeLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.squareLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pairSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.tangentError' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o NormalCollar.olean NormalCollar.lean
+'Rhombus.inwardPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.dotBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.interiorRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o InnerDistance.olean InnerDistance.lean
+'Rhombus.RimConvergence.depthMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.depthPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.depthNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.depthLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.distanceCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o NormalFoot.olean NormalFoot.lean
+'Rhombus.outwardPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.foot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.normalForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.normalLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.minDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CollarMap.olean CollarMap.lean
+'Rhombus.RimConvergence.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.collarChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ExceptionalLevels.olean ExceptionalLevels.lean
+'Rhombus.plateauLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.finiteImageConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PlateContact.olean PlateContact.lean
+'Rhombus.RimConvergence.edgeFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.wallsFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o DistanceReduction.olean DistanceReduction.lean
+'Rhombus.RimConvergence.constantSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.constantWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.distanceVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ArcLength.olean ArcLength.lean
+'Rhombus.axisSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.arcLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.squareSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o DepthDeficit.olean DepthDeficit.lean
+'Rhombus.RimConvergence.defCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.defPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.defGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FiniteShift.olean FiniteShift.lean
+'Rhombus.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.arcIntCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.defMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.finiteShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SlopeDifference.olean SlopeDifference.lean
+'Rhombus.shiftLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.rightPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.slopeDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimReduction.olean RimReduction.lean
+'Rhombus.RimConvergence.localConstancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Efficient.rimLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SliceImports.olean SliceImports.lean
+lean -j4 -o Quarter.olean Quarter.lean
+'Rhombus.trigPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.turnAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.kernelIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ClosedVariation.olean ClosedVariation.lean
+'Rhombus.variationInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.closedVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.vCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.projVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o DepthSets.olean DepthSets.lean
+'Rhombus.levelClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.levelConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.levelBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.levelCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.levelEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.roll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.projPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Widths.olean Widths.lean
+'Rhombus.RimConvergence.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sqrtFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.fivePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.radiusPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.radiusEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.radiusSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.levelWall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.levelRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o AngleBudget.olean AngleBudget.lean
+'Rhombus.absSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.costIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.budgetEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o MeanBudget.olean MeanBudget.lean
+'Rhombus.RimConvergence.costInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.budgetInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.meanBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.minBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FiberArea.olean FiberArea.lean
+'Rhombus.spanIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.compactFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.spanWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.centeredSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PairedArea.olean PairedArea.lean
+'Rhombus.pairedInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pairedArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pairedPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SliceBounds.olean SliceBounds.lean
+'Rhombus.RimConvergence.spanAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.spanWall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o AngleChange.olean AngleChange.lean
+'Rhombus.weakIntervalMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.cosChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Slices.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SplitIntegral.olean SplitIntegral.lean
+'Rhombus.Slices.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.splitAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Slices.twoArcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Slices.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Distance.olean Distance.lean
 'Rhombus.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Rhombus.turns' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Rhombus.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -8,27 +491,594 @@ lean -j1 -o Distance.olean Distance.lean
 'Rhombus.steiner' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Rhombus.inner_area' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Rhombus.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
-lean -j1 -o Cut.olean Cut.lean
-'Rhombus.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.log_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.halve' depends on axioms: [propext, Classical.choice, Quot.sound]
-lean -j1 -o Collar.olean Collar.lean
-'Rhombus.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.normal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.trace_error' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.upper_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.collar_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.mixed_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.weak_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
-lean -j1 -o Oscillation.olean Oscillation.lean
-'Rhombus.exp_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Rhombus.log_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
-python -I check.py
-Area 442/125 work 10084/1365 pyramid quotient 1260500/20111
-Distance comparison margin at least 12/25 in the reduced polynomial
+lean -j4 -o SharpSlices.olean SharpSlices.lean
+'Rhombus.Slices.diskBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Slices.wallBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Slices.template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Slices.roundBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o DepthLayer.olean DepthLayer.lean
+'Rhombus.RimConvergence.layerMeas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.layerInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.verticalLayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.horizontalLayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LayerIntegral.olean LayerIntegral.lean
+'Rhombus.RimConvergence.areaInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.layerCake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.atDepth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.layerFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.diskPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.diskLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.layerDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.integrateQuadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SectionEstimates.olean SectionEstimates.lean
+'Rhombus.RimConvergence.areaDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.areaWall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.areaRound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.diskIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.wallIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o DistanceCost.olean DistanceCost.lean
+'Rhombus.RimConvergence.roundIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.distanceCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.noDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Pyramid.olean Pyramid.lean
+'Rhombus.roofContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.roofPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.baseIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.baseInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.baseCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pyramidAdmissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.roofScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.baseSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PyramidArea.olean PyramidArea.lean
+'Rhombus.fiberLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.spanLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.basePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.baseArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PyramidMass.olean PyramidMass.lean
+'Rhombus.pyramidSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pyramidLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pyramidMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PyramidChain.olean PyramidChain.lean
+'Rhombus.mirrorChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.flipX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.flipY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pyramidEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PyramidTest.olean PyramidTest.lean
+'Rhombus.roofBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pyramidQuarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pyramidTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.optimumLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.freeSlopeVaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.notCubicLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o UnorderedRim.olean UnorderedRim.lean
+'Rhombus.PreRim.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PreRim.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PreRim.toChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PreRim.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PreRim.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Semicircle.olean Semicircle.lean
+'Rhombus.AngleStep.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ArcCoordinates.olean ArcCoordinates.lean
+'Rhombus.PreRim.chartSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PreRim.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.FixedOn.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PreRim.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PreRim.chartInterpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ForcedOrder.olean ForcedOrder.lean
+'Rhombus.PreRim.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PreRim.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PreRim.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TracePiece.olean TracePiece.lean
+'Rhombus.Piece.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Fits.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.FixedOn.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Fits.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Piece.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Stitch.olean Stitch.lean
+'Rhombus.Piece.concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.fitLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.fitRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.realizable.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LineTrace.olean LineTrace.lean
+'Rhombus.lineSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.lineRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.lineMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ChainLength.olean ChainLength.lean
+'Rhombus.linePiece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Chain.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Chain.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RepeatRun.olean RepeatRun.lean
+'Rhombus.shiftFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cycle.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cycle.doubleRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cycle.shortRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cycle.fullRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RepeatPiece.olean RepeatPiece.lean
+'Rhombus.wrapMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.wrapSelf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.wrapPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.wrapStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Piece.repeatFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Piece.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.plateConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.hullPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimFromChain.olean RimFromChain.lean
+'Rhombus.Piece.toPreRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PlateFunction.scaleBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.highTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ExtremalCurve.olean ExtremalCurve.lean
+'Rhombus.efficientExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.extremalExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.extremalStructure' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FoldMesh.olean FoldMesh.lean
+lean -j4 -o CapVolume.olean CapVolume.lean
+'Rhombus.facesClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.baseCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.massPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PanelSupport.olean PanelSupport.lean
+'Rhombus.moveWithin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Plane.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.positiveLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Polygon.strictSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.rimZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FoldIdentity.olean FoldIdentity.lean
+'Rhombus.Face.lenPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Face.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Face.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Face.absoluteFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Face.linearJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Face.rimLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FluxSigns.olean FluxSigns.lean
+'Rhombus.Cap.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.hingeSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.edgeSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.edgePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FluxBalance.olean FluxBalance.lean
+'Rhombus.Walk.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.panelSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.totalFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.innerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.outerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.costIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CapChain.olean CapChain.lean
+'Rhombus.Cap.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Walk.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Cap.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.capBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Diamond.olean Diamond.lean
+'Rhombus.strictInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.baseEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.diamond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.diamondPlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o DiamondTent.olean DiamondTent.lean
+'Rhombus.Example.tentConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.tentZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.tentOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.sectorWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TentPanels.olean TentPanels.lean
+'Rhombus.Example.sectorP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.sectorQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.sectorR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.sectorS' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TentCap.olean TentCap.lean
+'Rhombus.Example.checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.interiorTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Example.capValueLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SmoothImports.olean SmoothImports.lean
+lean -j4 -o SmoothPlate.olean SmoothPlate.lean
+'Rhombus.openPlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.maxNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.dirField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o HessianIntegral.olean HessianIntegral.lean
+'Rhombus.SmoothField.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.energyCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.energySupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.energyInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.TestVelocity.energyOnPlate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.zeroIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.traceZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Pressure.olean Pressure.lean
+'Rhombus.energyNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.testExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.ratioPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pressureNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.TestVelocity.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.smoothLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.massCompress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.compressField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.compressGrad' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ScaleEnergy.olean ScaleEnergy.lean
+'Rhombus.Form.scaleNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.compressSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.compressHess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.compressEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ExitImports.olean ExitImports.lean
+lean -j4 -o RayChart.olean RayChart.lean
+'Rhombus.RimConvergence.dotCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.rayCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.windowMeas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.rayOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.rayBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.rayLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.rayInj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.detCoords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.rayDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.rayDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RayCover.olean RayCover.lean
+'Rhombus.gapFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.bodyOfPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.rayCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.gapCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RayGap.olean RayGap.lean
+'Rhombus.RimConvergence.rayConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.rayGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.onWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RayIntegral.olean RayIntegral.lean
+'Rhombus.hatIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.densityCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.gapCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.windowInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.rayIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ExitEstimate.olean ExitEstimate.lean
+'Rhombus.dotFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.densityInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.imageMeas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.exitEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SecondStep.olean SecondStep.lean
+'Rhombus.SmoothField.lineDer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.stepValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ShiftPair.olean ShiftPair.lean
+'Rhombus.SmoothField.smallShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.shiftPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.productInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.shiftInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.exchangeStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o WeakBound.olean WeakBound.lean
+'Rhombus.RimConvergence.relaxedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.weakBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FormOrder.olean FormOrder.lean
+'Rhombus.SmoothField.evalHess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.energyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BoundaryWork.olean BoundaryWork.lean
+'Rhombus.RimConvergence.boundaryCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.boundarySum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.boundaryNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.localEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Blur.olean Blur.lean
+'Rhombus.PlateFunction.supportBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PlateFunction.blurField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PlateFunction.blurMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PlateFunction.blurDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.reflectField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.reflectDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BlurEnergy.olean BlurEnergy.lean
+'Rhombus.SmoothField.reflectSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PlateFunction.blurHess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.rimSpreadInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.blurEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PressureUpper.olean PressureUpper.lean
+'Rhombus.tinyKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.PlateFunction.blurSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.pressureApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pressureUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pressureComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PositiveForm.olean PositiveForm.lean
+'Rhombus.Form.positive.xx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.yy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.mixLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Cancellation.olean Cancellation.lean
+'Rhombus.Form.positive.radBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.normBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o BoundaryMatrix.olean BoundaryMatrix.lean
+'Rhombus.RimConvergence.boundaryTraceSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.boundaryEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.minusEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.splitHess' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o GlobalSlack.olean GlobalSlack.lean
+'Rhombus.RimConvergence.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.globalSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.strictOfExcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ComparisonResult.olean ComparisonResult.lean
+'Rhombus.pressureLt63' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pressureBetween' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.equalityConsequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SegmentMean.olean SegmentMean.lean
+'Rhombus.alongInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.alongCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.alongDer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.alongSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SmoothSweep.olean SmoothSweep.lean
+'Rhombus.alongCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.alongField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.sweepField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.alongDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.sweepDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sweepNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PathMoment.olean PathMoment.lean
+'Rhombus.momentZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.momentInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.momentCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.momentStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o MomentTaylor.olean MomentTaylor.lean
+'Rhombus.sizePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.crossHess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.dirNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.meanShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.meanTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.sweepTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.sweepFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Bending.olean Bending.lean
+'Rhombus.Form.traceEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.crossBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Regular.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Regular.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RimBending.olean RimBending.lean
+'Rhombus.Regular.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.pairRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.bending' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o CompactField.olean CompactField.lean
+'Rhombus.Supported.int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.mom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Regular.ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Regular.bil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Regular.tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.cc' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PaidTrace.olean PaidTrace.lean
+'Rhombus.Bending.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.totalPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.totalMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.leftover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.initialCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ShiftIntegral.olean ShiftIntegral.lean
+'Rhombus.Supported.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.massLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.massMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.jointMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Supported.shiftMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LocalMask.olean LocalMask.lean
+'Rhombus.maxSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.dirBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.hessBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.feePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.feeCC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.feeCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.feeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.dWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.entryBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.secondBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o MaskEstimates.olean MaskEstimates.lean
+'Rhombus.dirComponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.firstBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.dirHere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.hessHere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SweptForm.olean SweptForm.lean
+'Rhombus.Regular.bandCC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.bandIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.bandPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Polarization.olean Polarization.lean
+'Rhombus.assembleEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.threeEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.alongThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.crossParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.bandThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.upgradeEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o Splice.olean Splice.lean
+'Rhombus.SmoothField.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.dirAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.dirSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.dirMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.spliceField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.spliceSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.spliceDir' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SpliceSplit.olean SpliceSplit.lean
+'Rhombus.Regular.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.upgradePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.momentSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.alongSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.crossSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.updated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.eq_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o MomentEstimates.olean MomentEstimates.lean
+'Rhombus.momentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sizeNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sizeScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.sweepClose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.crossScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.mixedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ShiftBounds.olean ShiftBounds.lean
+'Rhombus.dirScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.crossUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.crossNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.crossCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o AdjointBand.olean AdjointBand.lean
+'Rhombus.Regular.adjCC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.swapLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.massPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.massAvg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.bandSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o AdjointBound.olean AdjointBound.lean
+'Rhombus.swapUpgrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.feeLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Mask.hessCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.adjointBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LocalTrace.olean LocalTrace.lean
+'Rhombus.evalMassBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Regular.trMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.traceMassBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.updateMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LocalVolume.olean LocalVolume.lean
+'Rhombus.splicePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.spliceMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.spliceLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.bandFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.updateFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o DoubleSplice.olean DoubleSplice.lean
+'Rhombus.sizeX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sizeY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.patchField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.patchUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.patchLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.patchSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PatchEquality.olean PatchEquality.lean
+'Rhombus.shiftDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sweepCongr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.patchEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.assembleSelf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.patchEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LocalSlack.olean LocalSlack.lean
+'Rhombus.blurPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.feeArithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.localSlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SquareMean.olean SquareMean.lean
+'Rhombus.sqBoxMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sqBoxCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sqBoxArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.alongAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sweepAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SquareIntegral.olean SquareIntegral.lean
+'Rhombus.sweepContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sweepRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sweepCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.squareIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.swapSweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TinySmooth.olean TinySmooth.lean
+'Rhombus.chooseKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.kernelRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.UnitKernel.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.UnitKernel.lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.UnitKernel.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TraceControl.olean TraceControl.lean
+'Rhombus.alongBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sweepBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.sweepBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.SmoothField.trLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SquareTransfer.olean SquareTransfer.lean
+'Rhombus.squareCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.sweepPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.squareSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.patchTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.traceDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SpreadMean.olean SpreadMean.lean
+'Rhombus.RimConvergence.factorCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.layCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.shiftLay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.sweepLay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.outerEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.patchOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o MixIntegral.olean MixIntegral.lean
+'Rhombus.RimConvergence.lineCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.normalCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.layInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.outerTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.mixOuter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Form.positive.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SpreadKernel.olean SpreadKernel.lean
+'Rhombus.UnitKernel.meanField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.UnitKernel.meanPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.UnitKernel.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.UnitKernel.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.nearNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.mixLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TraceLower.olean TraceLower.lean
+'Rhombus.RimConvergence.speedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.smallArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.outerLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TubeImports.olean TubeImports.lean
+lean -j4 -o InverseArea.olean InverseArea.lean
+'Rhombus.planeArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.inverseMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.inverseIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o NormalInverse.olean NormalInverse.lean
+'Rhombus.tubeSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.tubeCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.depthLip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.normNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.nearRim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.shortBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.tubeInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o DoubleCount.olean DoubleCount.lean
+'Rhombus.coveredCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.countArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.countBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TubeCurvature.olean TubeCurvature.lean
+'Rhombus.Regular.evalCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.bendCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.insideAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.bendCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o PatchCurvature.olean PatchCurvature.lean
+'Rhombus.localCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.patchCurvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RegionCost.olean RegionCost.lean
+'Rhombus.avgTracePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.regionCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o TubeEstimate.olean TubeEstimate.lean
+'Rhombus.RimConvergence.meanTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.regionMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.tubeEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o InwardSlope.olean InwardSlope.lean
+'Rhombus.inwardRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.inwardLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.tinyApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o SecantEstimate.olean SecantEstimate.lean
+'Rhombus.secantEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.Bending.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o ThinRegion.olean ThinRegion.lean
+'Rhombus.thinCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.evalNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.thinTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.thinIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o FreeArc.olean FreeArc.lean
+'Rhombus.maskAround' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.RimConvergence.chooseArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o LocalRigidity.olean LocalRigidity.lean
+'Rhombus.RimConvergence.cubicOnArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j4 -o RhombusResult.olean RhombusResult.lean
+'Rhombus.RimConvergence.forcedCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.strictPressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pc90969' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rhombus.pc90969_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]

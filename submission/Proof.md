@@ -1,175 +1,197 @@
 # A single concave cap is strictly suboptimal on the clamped rhombus
 
-**Theorem.** In [PC-90969](https://github.com/OpenRSI-Foundation/physics-commons/issues/8669) one has $K<C$.
+**PC-90969**
 
-We prove strictness by contradiction, without estimating the size of the gap. A compactness argument for the cap problem is important here. Ruling out each individual finite cap would not suffice. We show that a minimizing sequence gives a limiting cap with Lipschitz normal and Lipschitz boundary slope. Local averaging near any part of its rim in the open plate would improve the unrestricted quotient unless the slope were constant there. This forces a distance function, which has too high a quotient on the given rhombus.
+For $\Omega=\{(x,y): |x|+2|y|<2\}$ the answer is **no**. With zero extension, $V(f)=\int f$, nuclear norm equal to the sum of the absolute eigenvalues, and all perimeter jumps charged, we prove
 
-## 1. Conventions and the comparison value
-
-Write $\Omega=\{|x|+2|y|<2\}$ and $J(u)=|D^2u|_*(\mathbb R^2)$ for Hessian variation with the nuclear norm. Write $V(u)=\int u$. We use two observations of Zhang and Cui in [their supporting note, §§2, 6–8](https://github.com/DelicateNorman/rhombic-slab/blob/f01a10834b203a0a8e9fcbb2b4f036071a89d145/proof.md).
-
-* For a polyhedral cap on $P$, put $g=-\partial_n u$ on its sides, $n$ the outward normal, and $D=\int_{\partial P}g\,ds$. Then $J=2D$. Indeed the interior Hessian is negative semidefinite, the boundary Hessian is $g n\otimes n\,ds$, and the total trace vanishes. For fixed sides and slopes take the minimum of all side planes on $P$ and zero elsewhere. This increases or preserves volume at unchanged cost by concavity.
-* Any continuous function supported on $\overline\Omega$ with finite Hessian variation and positive volume gives $K\le5J/V$. Contract its support about zero by a factor tending to one, preserving $J$ in dimension two, then mollify inside $\Omega$. This includes the limiting cap and the deformations below.
-
-Thus $K\le C$. For a convenient elementary upper test for $C$, take a unit pyramid with apex over zero. Use the first-quadrant vertices
 $$
- (35,0)/25,\ (33,6)/25,\ (28,11)/25,\ (0,25)/25
-$$
-and both reflections. The ordering gives a convex polygon in the plate (collinear subdivisions are immaterial). For consecutive unscaled vectors $a,b$ the work contribution is $|a-b|^2/\det(a,b)$ and the triangle area is $\det(a,b)/1250$. The volume is a third of the area. Hence
-$$
- C\le60\,\frac{40/210+50/195+980/700}{(210+195+700)/625}
- =\frac{1260500}{20111}<63. \tag{1}
-$$
-The proposal gives a much stronger upper bound. Only (1) will be needed.
-
-Take a minimizing sequence of side-plane envelopes with $D=1$, and put $V_*=\sup V/D$ over polygonal caps. Then $C=10/V_*$. These volumes are bounded. For indeed $g\ge\max u/4$ on every side by the supporting plane inequality and the diameter bound 4, so $\max u\le4/\operatorname{per}(P)$. Also $|P|\le\operatorname{per}(P)^2/(4\pi)$. Since the volumes tend to a positive limit the perimeters are bounded below, and the heights are bounded above. Discarding finitely many terms, the slopes have a **common positive lower bound** by $g\ge V/(4|\Omega|)$. By convex compactness we may suppose the bases converge in Hausdorff distance to a convex body with interior, since their areas are bounded below. In particular they contain a common disk. No uniform upper bound on the polygon slopes is assumed.
-
-## 2. Cutting one arc
-
-Here is a local refinement of the chord construction in the note. Use a boundary arc of length $l$ on one of the polygons, endpoints anywhere on sides. We take $l$ uniformly small compared to the common disk radius. Cut off that arc by its chord of length $\eta l$, keeping the main piece. Indeed the cut-off part is the convex hull of the short arc and has diameter at most $l$. In the collinear case keep the polygon. Take one chord endpoint as origin for this calculation. Use outward chord normal $\nu$ pointing to the cut-off part, and unit tangent $\tau$ along the chord. Let $\mathbb E$ denote arclength average on the arc, $z$ the boundary position and $b=1/g$. Put
-$$
- m=\mathbb E n=\eta\nu,\quad
- e=\mathbb E(n\cdot z),\quad
- q=\mathbb E|n\cdot\tau|,\quad
- \bar b=\mathbb E b,\quad A=\mathbb E g .
-$$
-The divergence theorem gives $le$ equal to twice the area cut away. The arc has height at most $lq$ above the chord since the absolute derivative of height is $|n\cdot\tau|$. Its projection along the chord has length at most $l$. Thus $0\le e\le2lq$.
-
-Use the new plane $w(x)=-m\cdot x/\bar b$ and set the competitor equal to $\min(u,w_+)$, where $w_+=\max(w,0)$. It is a polygonal cap since on the retained polygon it is a minimum of concave functions. Its cost $D'$ satisfies
-$$
- D'\le1-l A+l\eta^2/\bar b .
-$$
-On retained old sides slopes can only decrease, and the chord slope is at most $\eta/\bar b$. A collinear cut follows by using the same supporting line on the original side.
-
-The key improvement is that the area where volume can be lost is $O(l)$ uniformly, even if some slopes are very large. Let $E$ be the set in $P$ where $u>w_+$. For $x\in E$ the nonnegative slacks
-$$
- f_z(x)=n\cdot(z-x)-b u(x)
-$$
-have average $e-\bar b(u-w)\le e$. In particular $0<u-w\le e/\bar b$. Since $n\cdot z\ge0$ by support at $z$ and our choice of origin,
-$$
- \mathbb E |(n-bm/\bar b)\cdot x|
- \le\mathbb E\big[n\cdot z+f_z(x)+b(u-w)\big]\le3e.
-$$
-For any vector $v$, the strip $|v\cdot x|\le t$ intersects $P$ in area at most $8t/|v|$ if $v\ne0$, by the diameter bound. Taking $t=|v||E|/16$ gives $\int_E|v\cdot x|\ge |v||E|^2/32$. Apply this to $v=n-bm/\bar b$, with $|v|\ge|n\cdot\tau|$, and average. We get $q|E|^2\le96 e|E|$. If $q=0$ there is no loss. Otherwise $|E|\le192l$. Consequently
-$$
- 0\le V-V'\le384l^2q/\bar b .
-$$
-Comparing $V'\le V_*D'$ and putting $\xi=V_*-V\to0$ proves
-$$
- (A\bar b-1)+(1-|m|^2)\le\frac{384}{V_*}l q+\frac{\xi\bar b}{l V_*}. \tag{2}
-$$
-Both terms on the left are nonnegative. Since $q^2\le1-|m|^2$ by the choice of tangent, absorption gives, with a fixed constant $c$,
-$$
- (A\bar b-1)+(1-|m|^2)\le c(l^2+\xi/l). \tag{3}
+K=\inf_{f\in C_c^\infty(\Omega),\ V(f)>0}\frac{5\int_\Omega\|D^2f\|_*}{V(f)}
+\ <\
+C=\inf_{v\ {\rm cap}}\frac{5\sum |e|\,|[\nabla v]\cdot n_e|}{V(v)} .
 $$
 
-## 3. The limiting cap
+There is no sign condition in the first infimum and no bound on the number of cells in the second. The proof gives no numerical lower bound on $C-K$. The linked Lean files give the detailed derivations. The two infima appear together in [RhombusResult](RhombusResult.lean).
 
-Parameterize each rim counterclockwise on $\mathbb R/\mathbb Z$ at constant speed equal to its perimeter. These speeds converge to the positive limiting perimeter by the Cauchy perimeter formula. Take uniformly convergent boundary positions by compactness. In this paragraph the symbols for slopes, normals and positions on the sequence carry a subscript $j$.
+## 1. A closed chain comparison
 
-The mean squared oscillation of $n_j$ on an arc equals $1-|m|^2$. That of $\log g_j$ is at most $A\bar b-1$. Indeed for two positive numbers $(\log a-\log b)^2\le a/b+b/a-2$ by the hyperbolic sine inequality. Average over two independent arc points and divide by two. The logarithms are bounded in $L^2$ by the lower slope bound and $D=1$. From (3) both fields have strongly convergent subsequences in $L^2$. To see this, project onto piecewise constants by averaging on dyadic subintervals of fixed length $h$. The squared error has limsup at most $c' h^2$ by (3). Extract convergent projections for all fine dyadic meshes by a diagonal argument, then use the error bound to get a Cauchy subsequence. Pass also to a.e. convergence. Denote the limits by $n,\log g$.
+Use a conforming polygonal partition with counterclockwise cell boundaries. This convention costs nothing. Split edges at all vertices and crossings. If convex cells are needed, cut by all the supporting lines of the finitely many segments. The two-dimensional regions inside the base are convex, their interiors avoid all original cell boundaries and each affine restriction extends to the closure. The new cuts inside one piece have zero jump. Subdivision adds lengths with the same jump. In [FoldMesh](FoldMesh.lean) incidence is a permutation of the oriented cell sides into opposite pairs and the outer rim. This is the input representation of a partition.
 
-On **every** short interval of length $h$ the limiting mean squared oscillations are bounded by $c'h^2$. Thus both fields have Lipschitz versions. Indeed shrinking a centered interval by half changes its mean by at most $\sqrt{2c'}h$ by Cauchy–Schwarz. Summing on nested intervals bounds the difference from the Lebesgue value by a constant times $h$. Two nearby Lebesgue values can then be compared to the mean over one common interval of comparable length by the same estimate. In particular $g$ is positive, bounded and Lipschitz. Since the unit tangent is a fixed rotation of the normal, integrating the tangents shows that the limiting curve is $C^{1,1}$ with the given speed and normal. It traces the boundary of the limiting body $P$ once. For example, all the boundary maps are ordered by polar angle about the common disk center, have winding one, and the limiting curve still has these properties by uniform convergence. There are no constant portions since its speed is positive.
+Concavity extends the plane of each cell to an upper support by testing along segments from an interior point. Across an internal edge the two outward gradient fluxes sum to the absolute normal jump times length. At an outer edge the outward flux is negative, since the plane vanishes there and lies above a strictly positive value inside. Each cell has zero total flux by telescoping the rotated edge vectors. Thus internal work equals perimeter work $D$, and the quotient is $10D/V$. This includes edges on the clamp. See [PanelSupport](PanelSupport.lean), [FluxSigns](FluxSigns.lean) and [FluxBalance](FluxBalance.lean).
 
-Return to arclength $s$ on $\partial P$, with position $z(s)$. Define
+For an auxiliary problem take a finite closed chain with endpoints in a set $S\subset\overline\Omega$. For each directed edge $ab$ let $N$ be $b-a$ rotated clockwise through a right angle. Require $N\cdot(x-a)\le0$ on $S$ and
+$N\cdot(x-a)+w u(x)\le0$ wherever $u>0$, with $w>0$ depending on the edge. Here $u$ is continuous, nonnegative and supported in the closed plate. Write $g=|b-a|/w$, $n=N/|N|$. The chain costs $D=\sum |b-a|g$. For positive volume every edge has positive length.
+
+Let $M$ be the supremum of $V/D$ for positive cost, with zero adjoined. The cap rim qualifies by the support property. Therefore
+
+$$ C\ge 10/M. $$
+
+A four-triangle tent witnesses nonemptiness. For finiteness, sum the support inequalities at a positive point. The sum of the offsets involving that point cancels by closure. Each remaining offset relative to the initial vertex is bounded by edge length times the total length, and Cauchy's inequality bounds the square of total length by $D\sum w$. Even the looser estimate $u\le 2D$ on the enclosing square of area 16 suffices. See [ChainOptimum](ChainOptimum.lean), [CapChain](CapChain.lean) and [TentCap](TentCap.lean).
+
+Reflect the successive vertices $(35,0),(33,6),(28,11),(0,25)$ divided by 25 in both axes. Take the unit pyramid on the resulting polygon. Each edge costs $|b-a|^2/\det(a,b)$, the area is $\sum\det(a,b)/2$ and volume is area divided by three. Thus
+$10/M\le1260500/20111<63$. The [rational check](check.py) evaluates the quotient. [PyramidTest](PyramidTest.lean) proves the required strict test $10<63M$ directly.
+
+## 2. Compactness from a single chord
+
+Scale heights to $D=1$ and take $V\to M$ with $V>M/2$. Edges follow the boundary of the convex hull in positive order since they all support it, with a common open positive set to their left. A repeated circuit would split into two closed chains, subdividing an edge proportionally if necessary. Each still supports the whole function and would cost at least $V/M>1/2$. Thus there is one turn. The formal argument derives the order of triples directly from oriented supports and exclusion of subcycles in [ForcedOrder](ForcedOrder.lean) and [RimFromChain](RimFromChain.lean).
+
+Use constant speed $d$ and one turn of parameter length $1/2$, repeated to handle the seam. Write $z'=d(-n_2,n_1)$. Slopes have a uniform positive lower bound since each support bounds the height by $g$ times the plate diameter and $V>M/2$. This bounds the perimeter above. It is bounded away from zero because the positive set lies in the hull, has height at most 2 and has area bounded by the squared perimeter.
+
+On an arc starting at $o$ of length $\ell=dh$ write $E$ for averaging. Put
+
 $$
- u(x)=\left[\min_s g(s)n(s)\cdot(z(s)-x)\right]_+ .
+A=Eg,\quad B=E(1/g),\quad m=En,\quad v=n-\frac{m}{Bg},
+\qquad q=E\|v\|_1,\quad F=AB-|m|^2 .
 $$
-Its support is $P$. Fatou gives $D=\int g\,ds\le1$. For $x$ interior to $P$ the limsup of the old envelopes is at most each limiting side plane at a parameter of convergence, hence at most $u(x)$ by density and continuity. Outside $P$ the old caps eventually vanish. The common bound on heights gives $V(u)\ge V_*$.
 
-Conversely for **any** positive continuous assignment $g$ on this rim, the displayed envelope satisfies $V(u)\le V_* \int g\,ds$. Inscribe polygons with mesh tending to zero and use a sampled slope from each arc on the corresponding chord. The chord normals converge uniformly to the arc normals by continuity of the unit tangent. The positive parts of the minimum planes converge uniformly on bounded sets by uniform continuity. Collinear subdivisions use the least slope. Thus the costs have limsup at most $\int g\,ds$ and the volumes converge, proving the assertion. For our limit it follows that $D=1$ and $V(u)=V_*$.
+Then $Ev=0$ and $q^2\le2B E(g|v|^2)=2F$. For a short arc replace it by its chord. Its outward vector is $\ell m$, so weight $\ell B$ gives cost $\ell|m|^2/B$ and plane $L(x)=-m\cdot(x-o)/B$. The retained vertices are on the left by triple order. Clip $u$ to $\min(u,\max(0,L))$.
 
-The slope $g$ must be constant on each straight boundary segment. Otherwise decrease it continuously in a small subinterval on which it exceeds the minimum on that segment, keeping that minimum unchanged. No envelope value changes and the work decreases, a contradiction. It follows that from inside $P$ the gradient has the uniform boundary trace $-g(s)n(s)$ at differentiability points. Indeed a limiting active plane at a boundary point must have zero value there. Its supporting line has the unique normal there, and contact points with that line form a segment or a singleton, so all such planes have the same gradient. Compactness gives the uniform assertion.
+For $b_s=n_s\cdot(z_s-o)\ge0$, we have $Eb_s\le2\ell q$. Indeed integrate $z'$ and use
+$|\det(n_s,n_t)|\le\|v_s\|_1+\|v_t\|_1/(Bg_s)$, by expanding one factor and then the other. On $u>0$ averaging supports gives $B(u-L)\le Eb_s$. On the affected set $U$ one also has $v_s\cdot(x-o)\le b_s$ since $L<u$. Its mean in $s$ is zero, hence $E|v_s\cdot(x-o)|\le2Eb_s$. For any $v$, in the enclosing square the strip $|v\cdot(x-o)|\le a$ has area at most $16a/\|v\|_1$ by slicing in the larger component. Taking $a=|U|\|v\|_1/32$ gives a first moment at least $|U|^2\|v\|_1/64$. Consequently $|U|\le256\ell$ if $q>0$. If $q=0$ the volume loss is zero. In either case $B\Delta V\le512\ell^2q$. Comparing with $M$ yields
 
-## 4. Local averaging if the two infima agree
-
-The zero extension is Lipschitz. Write
 $$
- D^2u=B-A,\qquad B=g\,n\otimes n\,ds\ \text{on }\partial P,\qquad
- A=-D^2u\ \text{in }P^\circ
+M\ell F\le512\ell^2 q+B(M-V),\qquad hF\le c(h^3+M-V).
 $$
-where the interior measure is extended by zero. Both measures are positive semidefinite. For detail, concavity gives this sign in the interior. Test its negative Laplacian with cutoffs exhausting the interior, linear from zero to one across a thin inner collar (or vanishing first on a smaller collar). Integration by parts and the bounded gradient give uniformly bounded masses, since the collar area is of the order of its thickness. The same cutoff integration componentwise and the uniform gradient trace above give exactly the stated boundary term. Thus $J=2D$ by zero total trace. In particular if $K=C$, the function $u$ is an unrestricted minimizer in the compactly supported finite-Hessian class of §1.
 
-We claim in that event that $g$ is constant on every open arc inside $\Omega$. We give details because smoothing near a clamped side would not be a permissible local comparison.
+The last step absorbs a square using $q^2\le2F$ and the uniform bounds. See [SweptBound](SweptBound.lean), [CutArea](CutArea.lean), [CutVolume](CutVolume.lean) and [ChordDefect](ChordDefect.lean).
 
-Fix a compact subarc in $\Omega$ and a slightly larger one there. For small $h>0$ and $|\zeta|\le1$ use the diffeomorphisms
-$$
- \Phi_\zeta(x)=x+h\chi(x)\zeta,
-$$
-with a smooth compactly supported cutoff in $\Omega$ equal to one on a neighborhood of the larger arc. Average $u\circ\Phi_\zeta$ over the uniform unit disk in $\zeta$ to obtain $u_h$. It has the required support and $V(u_h)=V(u)+O(h^2)$ by change of variables, since inverse Jacobians at fixed image point are $1-h\nabla\chi\cdot\zeta+O(h^2)$ uniformly.
+Each component variance of $n$ is at most $1-|m|^2$, and that of $\log g$ is at most $AB-1$ by centering at $\log A$ and applying $x^2\le e^x+e^{-x}-2$. Thus each field has squared oscillation integral at most $c(h^3+M-V)$. The fields are bounded in $L^1$ by the lower slope bound and the cost. Extract convergence of their integrals on a countable sequence of refining grids. Replacing each by cell averages has $L^1$ error with limsup $O(h)$ by Cauchy's inequality. This gives a subsequence converging in $L^1$ and almost everywhere. On the limit each interval has squared oscillation integral $O(h^3)$ by Fatou. The differences of successive endpoint half-interval averages are $O(h)$ at scale $h$. Sum the geometric series at both ends and use differentiation at Lebesgue points to get Lipschitz representatives. See [RimCompact](RimCompact.lean), [ArcDerivative](ArcDerivative.lean) and [RimFields](RimFields.lean).
 
-The Hessian of the average takes the form
-$$
- D^2u_h=B_h-A_h+E_h,\quad A_h,B_h\succeq0,\quad
- \int\operatorname{tr}(B_h+A_h)\le J(u)+O(h^2),\quad
- \|E_h\|_1=O(h^2). \tag{4}
-$$
-In fact transform each of $A,B$ by pullback and congruence with $D\Phi_\zeta$ and average. In integration against the original measure at $y$, the trace multiplier matrix is
-$D\Phi_\zeta D\Phi_\zeta^T/|\det D\Phi_\zeta|$ at $\Phi_\zeta^{-1}y$. This equals the identity plus a term linear in $h\zeta$ plus uniform $O(h^2)$. This proves the trace estimate. The remaining term is the average of
-$h D^2\chi(x)(\zeta\cdot\nabla u(\Phi_\zeta(x)))$.
-Subtract $\nabla u(x)$ inside the scalar product by symmetry. The $L^1$ difference of the gradients is $O(h)$ by the fundamental theorem along $x+\theta h\chi(x)\zeta$, $0\le\theta\le1$, using bounded inverse Jacobians and finite Hessian variation. This argument applies by mollifying $u$ and passing in $W^{1,1}$. The measure chain rule above follows by the same approximation, changing variables against continuous compactly supported tests.
+## 3. An extremal envelope
 
-On the neighborhood of the subarc, $A_h,B_h$ are just disk averages with radius $h$. We have $\operatorname{tr}(A_h+B_h)\le c/h$ there. Indeed $B$ has mass $O(h)$ on such disks by the $C^{1,1}$ graph property and bounded $g$. The trace of $A$ has the same bound by testing $\operatorname{tr} A=\operatorname{tr} B-\Delta u$ with a cutoff on a doubled disk and using bounded $\nabla u$.
+Pass also to limits of initial points and speeds. Integration gives uniform convergence of the positions, preserving support and triple order. The limit has Lipschitz unit normal $n$ and Lipschitz positive slope $g$. Form the envelope
 
-For positive semidefinite matrices $U,W$ the cancellation satisfies
-$$
- \operatorname{tr}(U+W)-\|U-W\|_*
- \ \ge\ \frac{2\operatorname{tr}(UW)}{\operatorname{tr}(U+W)}
-$$
-with zero allowed when both vanish. In an eigenbasis of $U-W$ the off-diagonal entries of the two matrices agree. Alternatively, with $P_+$ the nonnegative spectral projection and $P_-=I-P_+$, half the left side is $\operatorname{tr}(P_+ W)+\operatorname{tr}(P_- U)$. Split $U^{1/2} W^{1/2}$ by inserting $P_++P_-$, use the Hilbert–Schmidt triangle inequality and bound the two norms by
-$\sqrt{\operatorname{tr}U\,\operatorname{tr}(P_+ W)}$ and
-$\sqrt{\operatorname{tr}W\,\operatorname{tr}(P_- U)}$. Cauchy–Schwarz gives the claim.
+$$ u(x)=\max(0,\min_s g_s n_s\cdot(z_s-x)). $$
 
-At points $x$ in the inner collar over the compact arc of thickness $h/4$, let $n_x$ denote the normal at the nearest boundary point. In $B_h(x)$ the scalar weight is at least $c_0/h$ since a boundary interval of length at least $h/2$ lies in the disk and $g$ has positive minimum. All contributing normals differ from $n_x$ by $O(h)$. Thus
-$$
- h\operatorname{tr}(A_h B_h)\ge
- c_1 n_x^T A_h n_x-c_2 h^2\operatorname{tr}A_h
-$$
-by $|a+b|^2\ge |a|^2/2-|b|^2$ applied after taking the positive square root. Minimality gives $J(u_h)\ge J(u)-O(h^2)$. By (4) the integral of the cancellation on the collar is at most $O(h^2)$. Hence the integral there of $n_x^TA_h n_x$ is $O(h^2)$.
+On the plate this dominates the pointwise limsup of the heights by testing every parameter of convergence, then using density and continuity. The body is the intersection of the inward half-planes. The positive mass ensures interior. Its boundary is traced by $z$. For detail, if a point of the body on a supporting line were missed, take it as origin. The normalized projection of $z$ onto the tangent of that line is monotone since the curve stays on one side and the origin lies to the left of each directed tangent. Periodicity makes it constant, forcing collinearity. Every boundary point has an active support by compactness. Triple order and the nonzero tangent exclude a repeated point within a turn, since then one of the two arcs would have to lie on the same support line and return with constant tangent. Convexity puts the body in the plate. See [RimCoverage](RimCoverage.lean), [SimpleRim](SimpleRim.lean) and [ConvexBody](ConvexBody.lean).
 
-It follows over any slightly smaller subarc that
+The volume is at least $M$ by bounded reverse Fatou, and $d\int_{\rm turn}g\le1$ by Fatou. For any continuous positive slopes on this curve the converse comparison $V\le Md\int_{\rm turn}g$ holds. Use inscribed chords of a fine uniform mesh, each weighted by arc length divided by the slope at the start. The planes converge uniformly on the plate to the corresponding tangent supports, by uniform continuity of the tangent and boundedness of the slopes. Lower the envelope by $\epsilon$ and take the positive part. It now qualifies for this chain, losing at most $16\epsilon$ in mass. Each chord costs at most arc length times its starting slope. Pass to the Riemann integral and let $\epsilon$ decrease to zero. Thus $V(u)=M$ and the cost is one. See [MeshChain](MeshChain.lean), [ExactEnvelope](ExactEnvelope.lean) and [ExtremalCurve](ExtremalCurve.lean).
+
+Slopes at contacts of the same supporting line agree. Indeed the contacts form a flat arc, possibly across the seam, by triple order. If the slope varied, reduce it continuously on an interior subarc where it exceeds a smaller value on that line, leaving the smaller value unchanged. This preserves the envelope and strictly lowers cost. By compactness any minimizing plane at interior points approaching $z_s$ consequently has gradient tending to $-g_s n_s$, uniformly in $s$. See [ContactSlope](ContactSlope.lean) and [BoundaryTrace](BoundaryTrace.lean).
+
+Write $G(s,t)=z_s-t n_s$. Chord distance controls the shorter parameter separation by local nonzero speed and compact injectivity away from the diagonal. Hence the normal is Lipschitz in position, and the departure from the tangent is at most a constant times squared chord distance by integration. For small positive $t$ these estimates give $|G(s,t)-z_j|^2\ge t^2+c|z_s-z_j|^2$ for a uniform $c>0$. The inward points lie inside and have depth $t$, the minimum supporting distance. This also follows from the normal foot construction in [NormalFoot](NormalFoot.lean) and [CollarMap](CollarMap.lean).
+
+## 4. Comparison with smooth fields
+
+Let $J(f)=\int\|D^2f\|_*$. For smooth compact fields supported in $a\Omega$ with positive volume, the rescaling $f(ax)$ gives $K V(f)\le5a^2J(f)$. The Hessian in [SmoothPlate](SmoothPlate.lean) uses iterated coordinate derivatives. Symmetry, the eigenvalue formula, vanishing integrated trace and restriction of the energy to the plate are checked in the proof.
+
+We first show, for each vector $v$ and each nonnegative smooth compact test $\psi$,
+
 $$
- \int_{0<t<h/8} n^T\,dA\,n=O(h^2), \tag{5}
+\int u\,\partial_{vv}\psi\le d\int_{\rm turn} g_s(n_s\cdot v)^2\psi(z_s)\,ds .
 $$
-where $t$ is inward normal distance. Indeed for every $y$ in this smaller collar, the averaging centers $x$ of inward distance between $h/8$ and $h/4$ and boundary parameters within $h/8$ of that of $y$ have area at least $c_3 h^2$ and $|x-y|<h$. Use Fubini and the same square inequality comparing $n_x$ with $n_y$. The error is bounded by $O(h^2)$ times the finite total trace. The collar coordinates used here exist for small thickness by the $C^{1,1}$ property. Locally, normals are Lipschitz as functions of boundary position, so two nearest points at the same small distance must coincide. Conversely a normal segment of small length has its base point nearest by the quadratic tangent error. The normal coordinate Jacobian $1-\kappa t$ is uniformly close to one.
 
-## 5. Why the normal estimate forces constant slope
+Use the unscaled centered second difference at steps $\pm hv$. Its positive part on $u$ can occur only across an exit of the body. Use charts $x=z_s+tv$ for $|t|\le h$, $n_s\cdot v>0$ and a second chart for $-v$. A line parallel to $v$ has just one forward endpoint with strictly positive normal projection, so each chart is injective on a half-open turn. The absolute Jacobian is $d(n_s\cdot v)$. A positive endpoint value in the difference and an opposite endpoint outside give the required exit by continuity and strict interior support. The positive part is at most $(h-|t|)g_s(n_s\cdot v)$. For $t\ge0$ use the supporting plane directly. For $t<0$ interpolate from $t-h$ to zero by concavity, obtaining $u(z_s+tv)\ge(-t)/(h-t)\,u(z_s+(t-h)v)$ if the latter value is positive. The same bound follows. Change variables and use $\int_{-h}^h(h-|t|)\,dt=h^2$. Transfer differences to the test by translation, divide by $h^2$ and pass to the limit by uniform continuity of the test and its second derivatives on the relevant compact sets. See [RayChart](RayChart.lean), [RayCover](RayCover.lean), [RayGap](RayGap.lean) and [WeakBound](WeakBound.lean).
 
-Write $\tau=z'$ and use coordinates $x=z(s)-t n(s)$. With a smooth test $\psi$ compactly supported on the smaller arc and $a=n$ or $a=\tau$, the distributional identity in these coordinates is
+Choose a nonnegative smooth kernel $\psi$ of mass one with compact support in $\epsilon\Omega$. Write $f=u*\psi$. The test inequality with translated reflected kernels gives
+
 $$
- \int_{0<t<\delta}\psi\,a^T dA\,\tau
- =\int_0^\delta\int \nabla u(z(s)-tn(s))\cdot(\psi(s)a(s))'\,ds\,dt. \tag{6}
+D^2f=P-Q,\qquad
+P(x)=d\int_{\rm turn} g_s\psi(x-z_s)n_s\otimes n_s\,ds,\qquad P,Q\succeq0 .
 $$
-Indeed $\partial_s x=(1-\kappa t)\tau$ cancels the area Jacobian and $A=-D^2u$ there. First use a smooth weight compactly supported in $0<t<\delta$ and mollify $u$ in the interior. The test against the Hessian is continuous with compact support and the right side passes by gradient convergence in $L^1$. Let the weights increase to one on the open interval, using finite variation.
 
-With a nonnegative cutoff equal to one on the support of $\psi$ and $a=\tau$, (6) bounds the tangential mass there by $O(\delta)$. By (5) the normal mass is $O(\delta^2)$. Positivity and Cauchy–Schwarz now bound the left side of (6) for $a=n$ by $O(\delta^{3/2})$ (use the positive matrix density with respect to its trace). Divide by $\delta$ and use the boundary gradient trace on the right. Since $n\cdot n'=0$ a.e., we obtain
+Both traces integrate to one, by Fubini and the vanishing integral of the Laplacian. Thus $V(f)=M$, $J(f)\le2$ and the support fits in $(1+2\epsilon)\Omega$. Letting $\epsilon$ tend to zero yields $KM\le10$. See [BoundaryMatrix](BoundaryMatrix.lean), [BlurEnergy](BlurEnergy.lean) and [PressureUpper](PressureUpper.lean).
+
+## 5. Local averaging under hypothetical equality
+
+Suppose $KM=10$. Fix a short closed parameter interval around any free point, meaning $z_s\in\Omega$, and a smooth cutoff $0\le\chi\le1$ supported compactly in $\Omega$ and identically one on a neighborhood of this arc. Use a kernel as above with $\epsilon\le h^2$ and $h$ small. All constants below may depend on the arc and cutoff, independently of this finer kernel.
+
+For any smooth compact field split as above set
+$T=\operatorname{tr}(P+Q)$ and $S=T-\|P-Q\|_*$. Then
+$S\ge0$ and $2\operatorname{tr}(PQ)\le TS$.
+In dimension two the nuclear norm is the maximum of the absolute trace and the Euclidean length of the vector of diagonal difference and twice the off-diagonal entry. For a positive matrix that length is bounded by the trace. For the trace branch use $\operatorname{tr}(PQ)\le\operatorname{tr}(P)\operatorname{tr}(Q)$. For the other branch expand squares to get $T^2-\|P-Q\|_*^2\ge4\operatorname{tr}(PQ)$, then use $T+\|P-Q\|_*\le2T$. See [Cancellation](Cancellation.lean).
+
+For $|w|=h$ use the uniform segment mean $A_w f(x)=E f(x+t b)$ where $b=\pm w$ has equal probabilities and $t$ is uniform on $[0,1]$. Put $\rho=\chi^2$ and
+$\beta=4|\nabla\chi|^2+|\rho_{11}|+|\rho_{12}|+|\rho_{22}|\le B_0$.
+Replace $f$ by $(1-\rho)f+\rho A_w f$. We need a positive splitting with small **integrated** extra trace even when derivatives of the kernel are large.
+
+For each of $D=P,Q$ write $D_t=D(x+tb)$ and likewise for $T_t$. The new quadratic form on $v$ is
+
 $$
- 0=-\int g(s)\psi'(s)\,ds .
+(1-\rho)D(x)[v]+E\left[
+\rho D_t[v]+2(1-t)\partial_v\rho\,D_t[v,b]
++\tfrac12(1-t)^2\partial_{vv}\rho\, D_t[b]
++2\beta |v|^2 h^2 T_t
+\right].
 $$
-Thus $g$ is constant on each open arc in the plate.
 
-Each line supporting a side of the rhombus intersects $P$ in at most one segment or point. The slope is constant on those segments by §3. Continuity across the finitely many endpoints and isolated contacts therefore makes $g$ constant on the entire rim. The resulting envelope equals $g$ times the distance to the exterior of $P$ in $P$, since this is the minimum of the supporting line distances.
+Here two arguments denote the bilinear form. In the difference the last terms cancel. The first derivative difference is given by integrating the mixed second derivative with weight $1-t$. The value difference uses $(1-t)^2/2$ after integrating twice, since the signed linear terms cancel. The product rule now gives the exact Hessian. Positivity follows by completing the square at $\chi v+2(1-t)\partial_v\chi\, b$ and bounding the remaining negative contribution by the last term using $D_t[b]\le h^2 T_t$.
 
-## 6. A distance cap costs at least 63
+To integrate, move translations onto the coefficients. The mean of $\rho(y-tb)-\rho(y)$ is bounded by $B_0 h^2$ in absolute value by paired signs and Taylor's formula. The term involving $\partial_v\rho$ has zero constant contribution, and its variation is $O(B_0h)$ multiplied by a mixed entry bounded by $hT$ for unit $v$. The other terms already have two powers of $h$. Summing the coordinate estimates gives an increase at most $12B_0h^2\int T$ for each trace. The same paired weight estimate gives volume at least $(1-B_0h^2)V(f)$ for nonnegative $f$. See [SweptForm](SweptForm.lean), [SpliceSplit](SpliceSplit.lean), [AdjointBound](AdjointBound.lean), [LocalTrace](LocalTrace.lean) and [LocalVolume](LocalVolume.lean).
 
-Put $r=2/\sqrt5$, the inradius of the rhombus, $a=5-\pi$, and $p=\operatorname{per}(P)$. Its unscaled distance integral is $I=\int_0^r |P_t|\,dt$ where $P_t$ consists of centers of closed disks of radius $t$ in $P$. Each nonempty inner body is contained in the concentric rhombus of inradius $r-t$ and has perimeter at most $p-2\pi t$ by inclusion $P_t+t\mathbb B\subset P$ and the perimeter formula. Ignore the last possibly degenerate level. We prove $10p>63 I$.
+Do this successively in the coordinate directions. The modified field still fits in $(1+2h^2)\Omega$, has volume at least $(1-B_0 h^2)^2 M$ and total integrated trace at most $2(1+24B_0h^2)^2$. The scaling inequality and $KM=10$ therefore imply for the new slack
 
-For $p\le2\pi r$, the disk isoperimetric bound integrated to $p/(2\pi)$ gives $I\le p^3/(24\pi^2)$, which suffices. Otherwise, since $p\le10r$, write $p=10r-2a s$ with $0\le s<r$. At level $0\le t<s$ let $Q$ be the sum of the concentric rhombus of inradius $r-s$ and the disk of radius $s-t$. Steiner's formula gives
 $$
- \operatorname{per}(Q)=p-2\pi t,\qquad
- |Q|=5(r-t)^2-a(s-t)^2.
+0\le\int S_{\rm new}
+\le 2(1+24B_0h^2)^2-\frac{2(1-B_0h^2)^2}{(1+2h^2)^2}=O(h^2).
 $$
-This $Q$ bounds the area of $P_t$ from above. In detail, its surface area measure in the plane consists of $(s-t)d\theta$ and four atoms in the side normals. The integral of the support function of $P_t$ against the uniform part is no greater than for $Q$, by the perimeter bound and Cauchy's formula. At each atom the support function is bounded by $r-t$, attained by $Q$. Thus the mixed area $V(P_t,Q)=\tfrac12\int h_{P_t}\,dS_Q$ is at most $|Q|$. The planar Minkowski inequality $V(P_t,Q)^2\ge |P_t||Q|$ proves the assertion. Equivalently this last inequality follows by comparing the linear terms in Brunn–Minkowski for $Q+\lambda P_t$ at $\lambda=0$.
 
-For $s\le t\le r$ use just the containing rhombus. Integration yields
+On the smaller neighborhood of the arc the new matrices are precisely the uniform square means $\bar P,\bar Q$ on $x+[-h,h]^2$. See [DoubleSplice](DoubleSplice.lean), [PatchEquality](PatchEquality.lean) and [LocalSlack](LocalSlack.lean).
+
+## 6. From cancellation to a cubic deficit
+
+Distances between centers in this paragraph use the maximum norm. For a center within $h/4$ of $z_s$, the square contains all the kernel mass from a parameter interval of length at least $c h$ by the bounded speed and kernel support. Thus $\operatorname{tr}\bar P\ge c'/h$ since $g$ has positive minimum. Every contributing normal differs from $n_s$ by $O(h)$ by the Lipschitz estimate in position. Also
+$\operatorname{tr}\bar Q\le\operatorname{tr}\bar P+2\operatorname{Lip}(u)/h$
+by integrating the two second derivatives of $f$ across the square and using its inherited Lipschitz bound. Consequently the ratio of total mean trace to $\operatorname{tr}\bar P$ is bounded. For positive $D$ use
+$D[v]\le2D[w]+2\operatorname{tr}D\,|v-w|^2$.
+Average this for $D=\bar Q$, $v=n_s$ and $w$ the normals contributing to $\bar P$. The mixed trace bound gives
+
 $$
- I\le(5r^3-a s^3)/3,\qquad
- \frac{10p}{I}\ge75\frac{5-a x}{5-a x^3},\qquad x=s/r .
+\bar Q[n_s]\le c_1 S_{\rm new}(x)+c_2 h^2\operatorname{tr}\bar Q(x).
 $$
-This is greater than 63 since $75x-63x^3\le32$ on $[0,1]$ and $32(5-\pi)<60$. The cubic estimate follows for instance by expanding $63(x-.63)^2(x+1.26)\ge0$.
 
-Under equality $K=C$, §§3–5 would have produced a cap of quotient $C=10p/I>63$, contradicting (1). This proves $K<C$.
+See [TraceControl](TraceControl.lean), [SpreadKernel](SpreadKernel.lean) and [TraceLower](TraceLower.lean).
 
-## Scope
+Put $r=h/8$, and let $0<\eta<r$. Restrict $G$ to the chosen interval of length at most $1/4$ and $\eta/2\le t\le r$. Its inverse is uniformly Lipschitz. Depth controls the difference of the two $t$ values, and the shorter-arc inverse estimate controls the parameter difference by the spatial difference plus that depth difference and $O(r)$ times the parameter difference. Absorb the last term. Thus integration in parameters of a nonnegative function of $G$ is bounded by a fixed multiple of its area integral on the image. This follows by applying the Lipschitz image bound for two-dimensional Hausdorff measure to the inverse and using proportionality to area. See [InverseArea](InverseArea.lean) and [NormalInverse](NormalInverse.lean).
 
-The estimate above for distance caps is **not** a lower bound of 63 for general caps. Rather, equality of the two infima would impose the distance form on a cap minimizer. The argument gives no numerical lower bound on $C-K$. It uses the plate normalization, work identity, contraction and chord idea of [Zhang and Cui](https://github.com/DelicateNorman/rhombic-slab/blob/f01a10834b203a0a8e9fcbb2b4f036071a89d145/proof.md) and standard facts of convex geometry and measure integration. The numerical optimization and polynomial certificates in their note are unnecessary for the proof.
+For each center $x$ keep parameters with $G(s,t)$ within $h/8$ of $x$. If there are any, fix one reference normal. All such normals differ from it by $O(h)$ and the center lies within $h/4$ of the reference boundary point. Apply the quadratic form comparison again, then the inverse estimate and enlarge the area integral to the square. The parameter integral of $Q(G(s,t))[n_s]$ over the kept parameters is at most
+$c h^2(S_{\rm new}(x)+h^2\operatorname{tr}\bar Q(x))$.
+Integrate in centers. Each parameter pair is counted on area $h^2/16$. The integrated mean trace of $Q$ equals one, so
+
+$$
+\int_{\rm arc}\int_{\eta/2}^r Q(G(s,t))[n_s]\,dt\,ds=O(h^2).
+$$
+
+See [DoubleCount](DoubleCount.lean), [RegionCost](RegionCost.lean) and [TubeEstimate](TubeEstimate.lean).
+
+Write $F(r,s)=rg_s-u(G(s,r))\ge0$. For each sufficiently small $r$, choose $\eta$ so small that $u(G(s,\eta))\ge\eta(g_s-r^2)$ uniformly, by the active plane estimate in Section 3. Choose the kernel still finer so $\|f-u\|_\infty\le\eta r^2$. At $\eta/2$ use the upper supporting plane. The secant slope of $f(G(s,\cdot))$ on $[\eta/2,\eta]$ is at least $g_s-6r^2$. Its second derivative is bounded below by $-Q(G(s,t))[n_s]$. Integrating from a mean-value point to bound later slopes and transferring back to $u$ gives
+$F(r,s)\le 7r^3+r\int_{\eta/2}^r Q(G(s,t))[n_s]\,dt$.
+Thus on every such free arc
+
+$$ \int_{\rm arc} F(r,s)\,ds=O(r^3). $$
+
+The order of choices matters. All estimates for the tube are uniform in the final smoothing radius. See [InwardSlope](InwardSlope.lean), [SecantEstimate](SecantEstimate.lean) and [LocalRigidity](LocalRigidity.lean).
+
+## 7. Rigidity and the distance bound
+
+The support at $z_t$ evaluated at $G(s,r)$ and the quadratic tangent error give $u(G(s,r))\le r g_t+c(t-s)^2$. Interchanging parameters and using nonnegative deficits gives
+
+$$ r |g_s-g_t|\le F(r,s)+F(r,t)+c(t-s)^2. $$
+
+Put $r=\tau^2$ and $t=s+\tau^3$. Integrate from $x$ to $y$ strictly inside the arc, divide by $\tau^5$ and bound the absolute difference of the two moving averages at the endpoints by $O(\tau)$. Continuity gives $g_x=g_y$. Thus $g$ is locally constant on the free part. All contacts on each plate side have a common supporting line, hence a common slope there. The continuous image of the parameter interval can have at most four further values besides the countably many constants on free components. It must be a singleton. See [FiniteShift](FiniteShift.lean), [SlopeDifference](SlopeDifference.lean), [PlateContact](PlateContact.lean) and [DistanceReduction](DistanceReduction.lean).
+
+Let $p=d/2$ be the perimeter and $I$ the integral of distance to the boundary inside the body. Constant slope and unit cost imply $g=1/p$, $I=Mp$. We show $63I<10p$, contradicting Section 1.
+
+Set $R=2/\sqrt5$. At depth at least $t\ge0$ a nonempty inner body has horizontal projection $[m-w,m+w]$. Let $f(q)$ be the sum of the two vertical lengths at $m\pm q$. Its area is $\int_0^w f$. For $0\le\theta\le\pi/2$ use the two projections on $(\pm\cos\theta,\sin\theta)$. Each width is bounded by half the total projected variation of the original closed curve minus $2t$, since a disk of radius $t$ about each point fits in the body. Call the sum of these bounds $W(\theta)$. Comparing the opposite top and bottom endpoints gives
+
+$$
+ f(q)\sin\theta+4q\cos\theta\le W(\theta),\qquad
+ f(q)+2q\le2\sqrt5(R-t).
+$$
+
+The second inequality follows from the four plate walls moved in by $t$. Also $\int_0^{\pi/2}W=p-2\pi t$ by integrating the half-sum of absolute projected unit tangents. It equals $\max(|n_1|\sin\theta,|n_2|\cos\theta)$, whose integral is one by splitting at equality. See [PairedArea](PairedArea.lean) and [SliceBounds](SliceBounds.lean).
+
+For $H,B\ge0$ with $H+B=w$, use $q=H+B\cos\theta$ up to $\cos\alpha=1/\sqrt5$ and $q=B\cos\theta$ from $\alpha$ to $\pi/2$. Integrate the first bound times $B$, filling the interval of length $H$ between the two ranges with the second bound. As $4\sin\alpha+2\cos\alpha=2\sqrt5$, the area is at most
+
+$$
+B(p-2\pi t)+2\sqrt5(R-t)H-\pi B^2-2\sqrt5 BH-H^2.
+$$
+
+Choosing $H=0$ or $B=0$ and completing squares gives $(p-2\pi t)^2/(4\pi)$ or $5(R-t)^2$. Nonempty levels require $t\le\min(R,p/(2\pi))$. Integration yields $I\le p^3/(24\pi^2)$ or $I\le 5R^3/3$. These prove the desired strict inequality for $p\le2\pi R$ or $p\ge10R$ respectively.
+
+In between, put $a=5-\pi$ and $p=10R-2as$, $0<s<R$. For $t<s$ choose $(H,B)$ proportional to $(\sqrt5(R-s),s-t)$. Substitution gives $(2\lambda-\lambda^2)(5(R-t)^2-a(s-t)^2)$ for proportionality factor $\lambda$. Bound the first factor by one. For $t\ge s$ use the wall bound. Layer integration gives $I\le(5R^3-as^3)/3$. With $x=s/R$ the required comparison reduces to $a(75x-63x^3)<60$. For $x\ge0$ the cubic in parentheses is at most 32 by expanding $63(x-0.63)^2(x+1.26)\ge0$, and $a<1.86$. See [SplitIntegral](SplitIntegral.lean), [SectionEstimates](SectionEstimates.lean), [DistanceCost](DistanceCost.lean) and [Distance](Distance.lean).
+
+This contradiction excludes $KM=10$. Hence $K<10/M\le C$, as claimed.
+
+## Sources and scope
+
+The [proposal by Xinglang Zhang and Zhiqing Cui](https://github.com/OpenRSI-Foundation/physics-commons/issues/8669) and their [supporting note](https://github.com/DelicateNorman/rhombic-slab/blob/f01a10834b203a0a8e9fcbb2b4f036071a89d145/proof.md) supplied the normalization, cap identity, scaling and starting chord construction. Their [example](https://github.com/DelicateNorman/rhombic-slab/blob/f01a10834b203a0a8e9fcbb2b4f036071a89d145/roof.json) was consulted during exploration. No numerical bound from that work is needed. The [fixed-side obstruction by Yohtaro Soga](https://github.com/OpenRSI-Foundation/physics-commons/issues/9609) concerns a side limit versus unrestricted caps. Our argument compares unrestricted caps with all smooth tests and does not invoke that result. The localization of the chord loss, the two-scale cancellation argument and the distance comparison above give the strict separation.

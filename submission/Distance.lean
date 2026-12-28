@@ -67,7 +67,6 @@ theorem comparison (A B I : ℝ) (hb : 0<B)
   apply le_of_mul_le_mul_right _ hb
   nlinarith
 
-
 #print axioms witness
 #print axioms turns
 #print axioms cubic
